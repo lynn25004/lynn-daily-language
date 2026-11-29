@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "firmware",
+      "pos": "n.",
+      "meaning": "控制硬體的程式",
+      "example": "Updating the firmware usually takes a while.",
+      "example_zh": "更新韌體通常需要一段時間。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "最佳化、優化",
+      "example": "We need to optimize the code for speed.",
+      "example_zh": "我們需要優化程式碼以提高速度。"
+    },
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署、配置",
+      "example": "When will the new system be deployed?",
+      "example_zh": "新系統什麼時候會部署？"
+    },
+    {
+      "word": "debug",
+      "pos": "v.",
+      "meaning": "除錯、偵錯",
+      "example": "I spent hours trying to debug this issue.",
+      "example_zh": "我花了幾個小時試圖解決這個問題。"
+    },
+    {
+      "word": "efficiency",
+      "pos": "n.",
+      "meaning": "效率、效能",
+      "example": "Improving energy efficiency is crucial for IoT.",
+      "example_zh": "提高能源效率對物聯網至關重要。"
+    },
+    {
+      "word": "schedule",
+      "pos": "n.",
+      "meaning": "行程、排程",
+      "example": "What's on your schedule for tomorrow?",
+      "example_zh": "你明天的行程是什麼？"
+    },
+    {
+      "word": "commute",
+      "pos": "n.",
+      "meaning": "通勤（路程）",
+      "example": "My commute to work is pretty long.",
+      "example_zh": "我上班的通勤路程相當長。"
+    },
+    {
+      "word": "sustainable",
+      "pos": "adj.",
+      "meaning": "永續的、可持續的",
+      "example": "We aim for sustainable renewable energy.",
+      "example_zh": "我們目標是永續的再生能源。"
+    },
+    {
+      "word": "integrate",
+      "pos": "v.",
+      "meaning": "整合、結合",
+      "example": "How do we integrate this new module?",
+      "example_zh": "我們如何整合這個新模組？"
+    },
+    {
+      "word": "innovative",
+      "pos": "adj.",
+      "meaning": "創新的、革新的",
+      "example": "That's a truly innovative solution for IoT.",
+      "example_zh": "那真是個創新的物聯網解決方案。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "常用片語動詞（Phrasal Verbs）",
+      "rule": "片語動詞由動詞和介詞/副詞組成，意思常與字面不同，是口語中很常見的表達方式。",
+      "examples": [
+        "I need to set up my new development environment.（我需要設定我的新開發環境。）",
+        "Don't forget to log in to the system.（別忘了登入系統。）",
+        "Can you turn on the projector for the meeting?（你可以打開投影機開會嗎？）"
+      ]
+    },
+    {
+      "title": "條件句（第一型）",
+      "rule": "用於表達未來可能發生且結果會實現的情況。如果...發生，那麼...就會發生。",
+      "examples": [
+        "If we finish debugging early, we'll grab coffee.（如果我們早點完成除錯，我們就去喝咖啡。）",
+        "If you click that button, the system will restart.（如果你點擊那個按鈕，系統會重啟。）",
+        "If it rains tomorrow, I will work from home.（如果下雨，我會在家工作。）"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "わたしのしごとはエンジニアです。",
+      "example_zh": "我的工作是工程師。"
+    },
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、電燈",
+      "example": "でんきをけしてください。",
+      "example_zh": "請關燈。"
+    },
+    {
+      "kana": "きかい",
+      "kanji_romaji": "機械 / kikai",
+      "meaning": "機械",
+      "example": "このきかいはあたらしいです。",
+      "example_zh": "這台機器是新的。"
+    },
+    {
+      "kana": "まいにち",
+      "kanji_romaji": "毎日 / mainichi",
+      "meaning": "每天",
+      "example": "まいにち、にほんごをべんきょうします。",
+      "example_zh": "我每天學日文。"
+    },
+    {
+      "kana": "いま",
+      "kanji_romaji": "今 / ima",
+      "meaning": "現在",
+      "example": "いま、なんじですか？",
+      "example_zh": "現在幾點？"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "じかんがありますか？",
+      "example_zh": "你有時間嗎？"
+    },
+    {
+      "kana": "まなぶ",
+      "kanji_romaji": "学ぶ / manabu",
+      "meaning": "學習",
+      "example": "あたらしいぎじゅつをまなびたいです。",
+      "example_zh": "我想學習新技術。"
+    },
+    {
+      "kana": "つかう",
+      "kanji_romaji": "使う / tsukau",
+      "meaning": "使用",
+      "example": "このツールをつかいます。",
+      "example_zh": "我會使用這個工具。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "分かる / wakaru",
+      "meaning": "明白、懂",
+      "example": "にほんごがすこしわかります。",
+      "example_zh": "我懂一點日文。"
+    },
+    {
+      "kana": "むずかしい",
+      "kanji_romaji": "難しい / muzukashii",
+      "meaning": "困難的",
+      "example": "このもんだいはむずかしいです。",
+      "example_zh": "這個問題很難。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "名詞は名詞です (介紹身份或事物)",
+      "structure": "名詞1 + は + 名詞2 + です",
+      "rule": "用來介紹或說明名詞1是什麼。 'は' 讀作 'wa'，是主題標示助詞，'です' 是肯定句結尾。",
+      "examples": [
+        "わたしはエンジニアです。（我是工程師。）",
+        "これはわたしのパソコンです。（這是我的筆記型電腦。）"
+      ]
+    },
+    {
+      "title": "動詞ます形 + たいです (表達願望)",
+      "structure": "動詞ます形 + たいです",
+      "rule": "將動詞的ます形去除ます，加上たいです，表示說話者想做某事或有某種願望。",
+      "examples": [
+        "IoTぎじゅつをまなびたいです。（我想學習物聯網技術。）",
+        "おもしろいプロジェクトをしたいです。（我想做有趣的專案。）"
+      ]
+    }
+  ]
+}
