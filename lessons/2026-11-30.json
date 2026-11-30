@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "stand-up",
+      "pos": "n.",
+      "meaning": "團隊每日站立會議",
+      "example": "Let's have a quick stand-up.",
+      "example_zh": "我們來開個快速站立會議吧。"
+    },
+    {
+      "word": "bandwidth",
+      "pos": "n.",
+      "meaning": "精力或時間負荷",
+      "example": "I don't have enough bandwidth.",
+      "example_zh": "我沒那麼多精力處理這個。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化，讓效能更好",
+      "example": "We need to optimize this code.",
+      "example_zh": "我們需要優化這段程式碼。"
+    },
+    {
+      "word": "bug",
+      "pos": "n.",
+      "meaning": "程式錯誤，臭蟲",
+      "example": "Oh no, I found a bug!",
+      "example_zh": "喔不，我發現一個錯誤！"
+    },
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署或發布軟體",
+      "example": "When can we deploy the new version?",
+      "example_zh": "我們什麼時候可以部署新版本？"
+    },
+    {
+      "word": "feedback",
+      "pos": "n.",
+      "meaning": "回饋，意見",
+      "example": "Your feedback is super helpful.",
+      "example_zh": "你的回饋超級有幫助。"
+    },
+    {
+      "word": "prototype",
+      "pos": "n.",
+      "meaning": "原型，初始樣品",
+      "example": "Let's build a simple prototype.",
+      "example_zh": "我們先建一個簡單的原型吧。"
+    },
+    {
+      "word": "integrate",
+      "pos": "v.",
+      "meaning": "整合，結合",
+      "example": "We need to integrate these systems.",
+      "example_zh": "我們需要整合這些系統。"
+    },
+    {
+      "word": "deadline",
+      "pos": "n.",
+      "meaning": "截止日期，最後期限",
+      "example": "The deadline is coming up fast.",
+      "example_zh": "截止日期很快就要到了。"
+    },
+    {
+      "word": "troubleshoot",
+      "pos": "v.",
+      "meaning": "排除故障或問題",
+      "example": "Can you troubleshoot this issue?",
+      "example_zh": "你能幫我排除這個問題嗎？"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "現在完成式 (Present Perfect)",
+      "rule": "用於表達從過去某時開始並持續到現在的動作，或剛完成且影響現在的經驗。",
+      "examples": [
+        "I've already finished my morning tasks.（我已經完成我早上的任務了。）",
+        "Have you ever worked on an IoT project?（你曾經做過物聯網專案嗎？）",
+        "The system has been stable since the update.（系統自從更新後一直很穩定。）"
+      ]
+    },
+    {
+      "title": "情態助動詞 (Modal Verbs) - should/could/might",
+      "rule": "這些詞用來表達建議、可能性、能力或義務，讓語氣更委婉或有彈性。",
+      "examples": [
+        "We should check the logs for errors.（我們應該檢查日誌找錯誤。）",
+        "You could try restarting the server.（你可以試著重啟伺服器。）",
+        "The bug might be in the new feature.（那個錯誤可能在新功能裡。）"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうもがんばってしごとをします。",
+      "example_zh": "今天也要努力工作。"
+    },
+    {
+      "kana": "かいしゃ",
+      "kanji_romaji": "会社 / kaisha",
+      "meaning": "公司",
+      "example": "わたしのかいしゃはしんじゅくにあります。",
+      "example_zh": "我的公司在新宿。"
+    },
+    {
+      "kana": "まいにち",
+      "kanji_romaji": "毎日 / mainichi",
+      "meaning": "每天",
+      "example": "まいにち日本語をべんきょうします。",
+      "example_zh": "我每天都學習日語。"
+    },
+    {
+      "kana": "きゅうけい",
+      "kanji_romaji": "休憩 / kyuukei",
+      "meaning": "休息",
+      "example": "ちょっときゅうけいしましょうか。",
+      "example_zh": "我們稍微休息一下好嗎？"
+    },
+    {
+      "kana": "はじめる",
+      "kanji_romaji": "始める / hajimeru",
+      "meaning": "開始",
+      "example": "かいぎは10じにはじまります。",
+      "example_zh": "會議在十點開始。"
+    },
+    {
+      "kana": "おわる",
+      "kanji_romaji": "終わる / owaru",
+      "meaning": "結束",
+      "example": "しごとは5じにおわります。",
+      "example_zh": "工作在五點結束。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "いいじかんですね。",
+      "example_zh": "時間剛剛好呢。"
+    },
+    {
+      "kana": "たいへん",
+      "kanji_romaji": "大変 / taihen",
+      "meaning": "辛苦的；糟了",
+      "example": "きょうのしごとはたいへんです。",
+      "example_zh": "今天的工作很辛苦。"
+    },
+    {
+      "kana": "てつだう",
+      "kanji_romaji": "手伝う / tetsudau",
+      "meaning": "幫忙",
+      "example": "ちょっとてつだっていただけませんか。",
+      "example_zh": "能請您幫一下忙嗎？"
+    },
+    {
+      "kana": "だいじょうぶ",
+      "kanji_romaji": "大丈夫 / daijoubu",
+      "meaning": "沒問題，沒關係",
+      "example": "これ、だいじょうぶですか？",
+      "example_zh": "這個沒問題嗎？"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "〜ませんか (邀請/提議)",
+      "structure": "動詞ます形去ます + ませんか",
+      "rule": "用來禮貌地邀請或提議對方一起做某事，也帶有詢問對方意願的語氣。",
+      "examples": [
+        "一緒にコーヒーを飲みませんか？（要不要一起喝咖啡？）",
+        "来週、IoTのイベントに行きませんか？（下週，要不要一起去IoT的活動？）"
+      ]
+    },
+    {
+      "title": "〜たいです (表達願望)",
+      "structure": "動詞ます形去ます + たいです",
+      "rule": "表示說話者想做某事的願望或意圖，是比較口語且常用的一種表達方式。",
+      "examples": [
+        "もっと日本語を勉強したいです。（我想學更多日文。）",
+        "新しいAIツールを使ってみたいです。（我想試用新的AI工具。）"
+      ]
+    }
+  ]
+}
