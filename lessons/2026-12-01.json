@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "使最佳化，效率提升",
+      "example": "We need to optimize this code for speed.",
+      "example_zh": "我們需要最佳化這段程式碼以提升速度。"
+    },
+    {
+      "word": "troubleshoot",
+      "pos": "v.",
+      "meaning": "解決問題，排除故障",
+      "example": "Can you help me troubleshoot this network issue?",
+      "example_zh": "你能幫我解決這個網路問題嗎？"
+    },
+    {
+      "word": "prototype",
+      "pos": "n.",
+      "meaning": "原型，樣品，初步模型",
+      "example": "The team built a cool prototype for the IoT device.",
+      "example_zh": "團隊為那個物聯網裝置做了一個很酷的原型。"
+    },
+    {
+      "word": "integrate",
+      "pos": "v.",
+      "meaning": "整合，結合，併入",
+      "example": "We need to integrate this new feature smoothly.",
+      "example_zh": "我們需要將這個新功能流暢地整合進去。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的，高效率的",
+      "example": "Working from home is quite efficient for me.",
+      "example_zh": "對我來說，在家工作還蠻有效率的。"
+    },
+    {
+      "word": "feedback",
+      "pos": "n.",
+      "meaning": "回饋，意見，反應",
+      "example": "Please give me some feedback on my presentation.",
+      "example_zh": "請給我一些關於我簡報的回饋意見。"
+    },
+    {
+      "word": "collaborate",
+      "pos": "v.",
+      "meaning": "合作，協同工作",
+      "example": "Let's collaborate on this renewable energy project.",
+      "example_zh": "我們一起合作這個再生能源專案吧。"
+    },
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署，配置，展開",
+      "example": "We are ready to deploy the new software.",
+      "example_zh": "我們已經準備好部署新軟體了。"
+    },
+    {
+      "word": "update",
+      "pos": "n./v.",
+      "meaning": "更新，最新消息",
+      "example": "Do you have any updates on the project?",
+      "example_zh": "你有關於這個專案的最新進展嗎？"
+    },
+    {
+      "word": "recharge",
+      "pos": "v.",
+      "meaning": "充電，恢復精力",
+      "example": "I need a coffee break to recharge myself.",
+      "example_zh": "我需要一杯咖啡時間來幫自己充電。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "現在完成式 (Present Perfect)",
+      "rule": "用於描述從過去某刻開始並持續到現在，或在過去發生但影響現在的動作或狀態。",
+      "examples": [
+        "I have just finished reviewing the IoT security report. (我剛完成審閱物聯網安全報告。)",
+        "She has worked on embedded systems for five years. (她已經在嵌入式系統領域工作五年了。)",
+        "Have you ever used this AI tool for coding? (你曾用過這個AI工具來寫程式嗎？)"
+      ]
+    },
+    {
+      "title": "條件句 (Conditional Type 1)",
+      "rule": "描述可能發生在未來的情況及其結果，句型為「If + 現在簡單式, will + 原形動詞」。",
+      "examples": [
+        "If the server crashes, we will need to restart it immediately. (如果伺服器當機，我們需要立即重啟它。)",
+        "If you optimize the algorithm, it will run much faster. (如果你最佳化演算法，它會跑得快很多。)",
+        "If we finish early, we can grab some bubble tea. (如果我們提早完成，我們可以去買些珍奶。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょう、しごとがあります。(kyou, shigoto ga arimasu.)",
+      "example_zh": "今天有工作。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "パソコン / pasokon",
+      "meaning": "個人電腦",
+      "example": "パソコンを つかいます。(pasokon o tsukaimasu.)",
+      "example_zh": "使用電腦。"
+    },
+    {
+      "kana": "でんわ",
+      "kanji_romaji": "電話 / denwa",
+      "meaning": "電話",
+      "example": "でんわを かけます。(denwa o kakemasu.)",
+      "example_zh": "打電話。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息，假日",
+      "example": "きょうは やすみです。(kyou wa yasumi desu.)",
+      "example_zh": "今天是休息日。"
+    },
+    {
+      "kana": "つかう",
+      "kanji_romaji": "使う / tsukau",
+      "meaning": "使用",
+      "example": "この ツールを つかいます。(kono tsuuru o tsukaimasu.)",
+      "example_zh": "使用這個工具。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "分かる / wakaru",
+      "meaning": "明白，理解",
+      "example": "わかりますか。(wakarimasu ka?)",
+      "example_zh": "你明白嗎？"
+    },
+    {
+      "kana": "おわる",
+      "kanji_romaji": "終わる / owaru",
+      "meaning": "結束，完成",
+      "example": "しごとが おわりました。(shigoto ga owarimashita.)",
+      "example_zh": "工作結束了。"
+    },
+    {
+      "kana": "はじめる",
+      "kanji_romaji": "始める / hajimeru",
+      "meaning": "開始",
+      "example": "かいぎを はじめます。(kaigi o hajimemasu.)",
+      "example_zh": "開始會議。"
+    },
+    {
+      "kana": "たいへん",
+      "kanji_romaji": "大変 / taihen",
+      "meaning": "辛苦，不得了",
+      "example": "これは たいへんです。(kore wa taihen desu.)",
+      "example_zh": "這很辛苦/很麻煩。"
+    },
+    {
+      "kana": "これ",
+      "kanji_romaji": "これ / kore",
+      "meaning": "這個",
+      "example": "これは IoT デバイスです。(kore wa IoT debaisu desu.)",
+      "example_zh": "這是IoT裝置。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "動詞のます形 (Verb -masu form)",
+      "structure": "動詞ます形（例：食べます、行きます）",
+      "rule": "這是日語動詞最基本的禮貌體形式，用於表示現在、未來或習慣性動作，也可用於詢問。",
+      "examples": [
+        "わたしは 毎日 パソコンを つかいます。 (我每天都使用電腦。)",
+        "きょう、AIツールについて べんきょうします。 (今天我要學習AI工具。)"
+      ]
+    },
+    {
+      "title": "～たいです (want to do something)",
+      "structure": "動詞ます形去ます + たいです",
+      "rule": "用於表達說話者想做某事的願望或意圖，是日常對話中很常用的一種表達方式。",
+      "examples": [
+        "あたらしい IoT デバイスを つくりたいです。 (我想要製作新的IoT裝置。)",
+        "もっと にほんごを べんきょうしたいです。 (我想要更努力學習日文。)"
+      ]
+    }
+  ]
+}
