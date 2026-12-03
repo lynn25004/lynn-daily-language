@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let's deploy the IoT firmware update before lunch.",
+      "example_zh": "我們在午餐前把物聯網韌體更新部署上去吧。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "自動化處理",
+      "example": "I want to automate my smart home lights.",
+      "example_zh": "我想把我的智慧家庭燈光自動化。"
+    },
+    {
+      "word": "renewable",
+      "pos": "adj.",
+      "meaning": "可再生的、環保的",
+      "example": "Renewable energy is the future of embedded tech.",
+      "example_zh": "再生能源是嵌入式技術的未來。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、使完美",
+      "example": "We need to optimize the AI tool for speed.",
+      "example_zh": "我們需要為了速度來優化這個 AI 工具。"
+    },
+    {
+      "word": "crash",
+      "pos": "v.",
+      "meaning": "當機、故障",
+      "example": "Why does my sensor script always crash?",
+      "example_zh": "為什麼我的感測器腳本總是當機？"
+    },
+    {
+      "word": "handy",
+      "pos": "adj.",
+      "meaning": "方便的、實用的",
+      "example": "This small debugging tool is super handy.",
+      "example_zh": "這個小型除錯工具超級方便。"
+    },
+    {
+      "word": "routine",
+      "pos": "n.",
+      "meaning": "例行公事、日常",
+      "example": "Checking sensor logs is part of my morning routine.",
+      "example_zh": "檢查感測器日誌是我早晨例行公事的一部分。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的",
+      "example": "Make sure the Wi-Fi connection is stable.",
+      "example_zh": "確保 Wi-Fi 連線是穩定的。"
+    },
+    {
+      "word": "fix",
+      "pos": "v.",
+      "meaning": "修理、解決問題",
+      "example": "Can you help me fix this server bug?",
+      "example_zh": "你可以幫我修好這個伺服器臭蟲嗎？"
+    },
+    {
+      "word": "upgrade",
+      "pos": "v.",
+      "meaning": "升級系統或設備",
+      "example": "I plan to upgrade my laptop tomorrow.",
+      "example_zh": "我計畫明天升級我的筆電。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用 have 加受害者與原形動詞，表示安排或要求別人幫你做某個工作或任務。",
+      "examples": [
+        "I will have the team check the solar panel code. (我會叫團隊檢查太陽能板的程式碼。)",
+        "Can you have him reboot the IoT device? (你可以叫他重啟那個物聯網裝置嗎？)",
+        "She had her assistant fix the bug. (她叫她的助理修好那個臭蟲。)"
+      ]
+    },
+    {
+      "title": "用 used to 表過去習慣",
+      "rule": "表示過去經常做但現在已經沒有了的習慣，後面直接接原形動詞。",
+      "examples": [
+        "I used to write code without tests. (我過去寫程式都不寫測試。)",
+        "She used to work in a renewable energy startup. (她過去曾在一家再生能源新創公司工作。)",
+        "We used to deploy apps manually. (我們以前都是手動部署應用程式。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんげん",
+      "kanji_romaji": "電源 / dengen",
+      "meaning": "電源開關",
+      "example": "でんげん を いれて ください。",
+      "example_zh": "請打開電源。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "いま じかん が ありません。",
+      "example_zh": "現在沒有時間。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち にほんご を べんきょうします。",
+      "example_zh": "我每天學習日文。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょう の しごと は おわりました。",
+      "example_zh": "今天的工作結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "わたし の パソコン は こわれていません。",
+      "example_zh": "我的電腦沒有壞。"
+    },
+    {
+      "kana": "あした",
+      "kanji_romaji": "明日 / ashita",
+      "meaning": "明天",
+      "example": "あした かいぎ が あります。",
+      "example_zh": "明天有會議。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子",
+      "example": "でんきじどうしゃ は かんきょう に いい です。",
+      "example_zh": "電動車對環境很好。"
+    },
+    {
+      "kana": "たかい",
+      "kanji_romaji": "高い / takai",
+      "meaning": "貴的、高的",
+      "example": "この センサー は ちょっと たかい です。",
+      "example_zh": "這個感測器有點貴。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作、建造",
+      "example": "あたらしい アプリ を つくります。",
+      "example_zh": "我要製作新的應用程式。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看、觀看",
+      "example": "モニター の がめん を みてください。",
+      "example_zh": "請看一下螢幕畫面。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "希望表達（～たいです）",
+      "rule": "接在動詞ます形（去掉ます）後面，表示說話者自己「想要做某事」。",
+      "structure": "動詞(ます形去掉ます) + たいです",
+      "examples": [
+        "にほんへ いきたいです。(我想要去日本。)",
+        "もっと べんきょうしたいです。(我想要更多學習。)"
+      ]
+    },
+    {
+      "title": "授受關係（～を ください）",
+      "rule": "向對方索取物品或請求提供協助時使用的禮貌說法，意思是「請給我...」。",
+      "structure": "名詞 + を + ください",
+      "examples": [
+        "コーヒー を ください。(請給我一杯咖啡。)",
+        "その データ を ください。(請給我那些資料。)"
+      ]
+    }
+  ]
+}
