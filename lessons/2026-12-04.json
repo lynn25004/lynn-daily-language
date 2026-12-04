@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統到生產環境",
+      "example": "Let's deploy the IoT firmware update this Friday.",
+      "example_zh": "我們這週五來部署物聯網韌體更新吧。"
+    },
+    {
+      "word": "robust",
+      "pos": "adj.",
+      "meaning": "強韌的、健全的、穩固的",
+      "example": "We need a robust network for our solar power system.",
+      "example_zh": "我們的太陽能系統需要一個穩固的網路。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "自動化處理",
+      "example": "AI tools can help automate our daily testing.",
+      "example_zh": "AI 工具可以幫忙自動化我們的日常測試。"
+    },
+    {
+      "word": "debugging",
+      "pos": "n.",
+      "meaning": "除錯、找出程式錯誤",
+      "example": "I spent hours debugging the embedded sensor code.",
+      "example_zh": "我花了好幾個小時除錯嵌入式感測器程式碼。"
+    },
+    {
+      "word": "streamline",
+      "pos": "v.",
+      "meaning": "簡化、使效率化",
+      "example": "This new dashboard will streamline our workflow.",
+      "example_zh": "這個新儀表板會讓我們的workflow更順暢。"
+    },
+    {
+      "word": "refresh",
+      "pos": "v.",
+      "meaning": "重新整理、提振精神",
+      "example": "Let's grab some coffee and refresh our minds.",
+      "example_zh": "我們去喝杯咖啡提提神吧。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、可信賴的",
+      "example": "Green energy systems must be super reliable.",
+      "example_zh": "綠能系統必須非常可靠。"
+    },
+    {
+      "word": "prompt",
+      "pos": "n.",
+      "meaning": "提示詞、指令",
+      "example": "Writing a good AI prompt saves a lot of time.",
+      "example_zh": "寫出好的 AI 提示詞可以省下很多時間。"
+    },
+    {
+      "word": "monitor",
+      "pos": "v.",
+      "meaning": "監控、監測",
+      "example": "We use sensors to monitor renewable energy output.",
+      "example_zh": "我們用感測器來監控再生能源產出。"
+    },
+    {
+      "word": "chill",
+      "pos": "adj.",
+      "meaning": "放鬆的、輕鬆愜意的",
+      "example": "Friday evening is always super chill.",
+      "example_zh": "星期五晚上總是超級輕鬆愜意。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用於請某人做某事或讓某事被處理，結構為 have + 受詞 + 過去分詞或原形動詞。",
+      "examples": [
+        "I'll have my colleague check the IoT code.（我會請同事檢查物聯網程式碼。）",
+        "Let's have the server updated tonight.（我們今晚把伺服器更新了吧。）",
+        "She had him fix the renewable energy sensor.（她找他修了再生能源感測器。）"
+      ]
+    },
+    {
+      "title": "用 find it + 形容詞 + to V 表達感受",
+      "rule": "用來表達對於做某件事的主觀看法，使句子聽起來更地道且自然。",
+      "examples": [
+        "I find it helpful to use AI tools for coding.（我覺得用 AI 工具來寫程式很有幫助。）",
+        "Do you find it hard to debug embedded systems?（你覺得對嵌入式系統除錯很難嗎？）",
+        "We find it relaxing to chat on Fridays.（我們覺得星期五聊天很放鬆。）"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "きんようび",
+      "kanji_romaji": "金曜日 / kinyoubi",
+      "meaning": "星期五",
+      "example": "きょうは金曜日ですね。",
+      "example_zh": "今天是星期五呢。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "金曜日の仕事はすぐ終わります。",
+      "example_zh": "星期五的工作很快就結束。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休假、休息",
+      "example": "あしたは週末の休みです。",
+      "example_zh": "明天是週末休假。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "パソコンでプログラムを書きます。",
+      "example_zh": "用電腦寫程式。"
+    },
+    {
+      "kana": "コーヒー",
+      "kanji_romaji": "koohii",
+      "meaning": "咖啡",
+      "example": "コーヒーを飲みながら話しましょう。",
+      "example_zh": "邊喝咖啡邊聊天吧。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "日本語を勉強する時間です。",
+      "example_zh": "是學習日文的時間了。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "毎日少しずつ日本語を勉強します。",
+      "example_zh": "每天一點一點學日文。"
+    },
+    {
+      "kana": "たのしい",
+      "kanji_romaji": "楽しい / tanoshii",
+      "meaning": "快樂的、有趣的",
+      "example": "プログラミングは楽しいです。",
+      "example_zh": "寫程式很有趣。"
+    },
+    {
+      "kana": "おきなわ",
+      "kanji_romaji": "沖縄 / okinawa",
+      "meaning": "沖繩",
+      "example": "いつか沖縄へ旅行したいです。",
+      "example_zh": "改天想去沖繩旅行。"
+    },
+    {
+      "kana": "せんせい",
+      "kanji_romaji": "先生 / sensei",
+      "meaning": "老師",
+      "example": "日本語の先生は親切です。",
+      "example_zh": "日文老師很親切。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "授受及想做某事 (〜たい)",
+      "structure": "動詞(ます形去掉ます) + たいです",
+      "rule": "表達說話者自己「想要做某事」的願望，口語中非常常用。",
+      "examples": [
+        "コーヒーを飲みたいです。（我想喝咖啡。）",
+        "もっと日本語を勉強したいです。（我想要學更多日文。）"
+      ]
+    },
+    {
+      "title": "場所 + で + 動詞",
+      "structure": "場所名詞 + で + 動詞",
+      "rule": "表示進行某個動作的發生地點，例如在家裡寫程式、在公司喝咖啡。",
+      "examples": [
+        "会社でパソコンを使います。（在公司使用電腦。）",
+        "カフェで日本語を勉強します。（在咖啡廳學日文。）"
+      ]
+    }
+  ]
+}
