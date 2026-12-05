@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署、把軟體上線",
+      "example": "Let's deploy this IoT firmware before lunch.",
+      "example_zh": "我們趁午餐前把這個物聯網韌體部署上去吧。"
+    },
+    {
+      "word": "gadget",
+      "pos": "n.",
+      "meaning": "小巧的電子產品、新奇小工具",
+      "example": "He bought a cool solar-powered charging gadget.",
+      "example_zh": "他買了一個很酷的太陽能充電小工具。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定的",
+      "example": "We need a reliable sensor for the renewable energy grid.",
+      "example_zh": "我們需要一個適用於再生能源電網的可靠感測器。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "使自動化",
+      "example": "I use AI tools to automate my daily testing tasks.",
+      "example_zh": "我用人工智慧工具來自動化我的日常測試工作。"
+    },
+    {
+      "word": "firmware",
+      "pos": "n.",
+      "meaning": "韌體",
+      "example": "Debugging this embedded firmware is driving me crazy.",
+      "example_zh": "除錯這個嵌入式韌體快把我搞瘋了。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "效率高的",
+      "example": "This new algorithm makes our server much more efficient.",
+      "example_zh": "這個新演算法讓我們的伺服器效率高多了。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "最佳化、優化",
+      "example": "Let's optimize the battery life of the smart device.",
+      "example_zh": "我們來優化這個智慧裝置的電池續航力吧。"
+    },
+    {
+      "word": "update",
+      "pos": "v.",
+      "meaning": "更新",
+      "example": "Don't forget to update your workspace environment.",
+      "example_zh": "別忘了更新你的工作區環境。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的",
+      "example": "The network connection is finally stable and fast.",
+      "example_zh": "網路連線終於穩定又快速了。"
+    },
+    {
+      "word": "backup",
+      "pos": "n.",
+      "meaning": "備份",
+      "example": "Always make a backup before changing the system code.",
+      "example_zh": "修改系統程式碼前一定要先備份。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 let 的用法",
+      "rule": "表示「允許、讓某人或某物去做某事」，後面接原形動詞，在工程師日常對話中非常常用。",
+      "examples": [
+        "Let me check the log file.（讓我看一下日誌檔案。）",
+        "Let the system run overnight.（讓系統跑一整晚吧。）",
+        "Let us know if you need any AI tools.（如果你需要任何AI工具請讓我們知道。）"
+      ]
+    },
+    {
+      "title": "用 used to 表過去習慣",
+      "rule": "用來描述過去經常做、但現在已經改變的習慣或狀態，很適合用來聊技術轉變的過程。",
+      "examples": [
+        "I used to write code in C, but now I love Python.（我以前用C語言寫程式，但我現在超愛Python。）",
+        "We used to reboot the server manually every day.（我們以前每天都要手動重啟伺服器。）",
+        "She used to work on embedded systems remotely.（她以前遠端從事嵌入式系統工作。）"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作、事業",
+      "example": "きょうのしごとをおわらせましょう。",
+      "example_zh": "把今天的的工作結束吧。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "あたらしいパソコンをかいました。",
+      "example_zh": "我買了一臺新電腦。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習、功課",
+      "example": "まいにち日本語をべんきょうします。",
+      "example_zh": "我每天都學日文。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "じかんがありません。",
+      "example_zh": "沒有時間了。"
+    },
+    {
+      "kana": "コーヒー",
+      "kanji_romaji": "koohii",
+      "meaning": "咖啡",
+      "example": "コーヒーをのみながらはなしましょう。",
+      "example_zh": "邊喝咖啡邊聊天吧。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子",
+      "example": "でんきじどうしゃはみらいのくるまです。",
+      "example_zh": "電動車是未來的車子。"
+    },
+    {
+      "kana": "えんじにあ",
+      "kanji_romaji": "enjinia",
+      "meaning": "工程師",
+      "example": "わたしはソフトウェアのえんじにあです。",
+      "example_zh": "我是軟體工程師。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假日",
+      "example": "どようびはやすみです。",
+      "example_zh": "星期六是假日。"
+    },
+    {
+      "kana": "しつもん",
+      "kanji_romaji": "質問 / shitsumon",
+      "meaning": "問題、提問",
+      "example": "ひとつしつもんがあります。",
+      "example_zh": "我有一個問題。"
+    },
+    {
+      "kana": "げんき",
+      "kanji_romaji": "元気 / genki",
+      "meaning": "有精神、健康",
+      "example": "きょうもげんきにがんばりましょう。",
+      "example_zh": "今天也充滿精神地加油吧。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "「〜を〜ます」動詞受詞表現",
+      "structure": "名詞 + を + 動詞(ます形)",
+      "rule": "表示動作的受詞對象，當你想表達「做某事」時最基本實用的日常句型。",
+      "examples": [
+        "コーヒーをのみます。（喝咖啡。）",
+        "コードをかきます。（寫程式碼。）"
+      ]
+    },
+    {
+      "title": "「〜から〜まで」時間或地點範圍",
+      "structure": "起點 + から + 終點 + まで",
+      "rule": "用來表示「從某個時間或地點到另一個時間或地點」，安排行程時超好用。",
+      "examples": [
+        "くじからごじまでしごとをします。（從九點到五點工作。）",
+        "うちからかいしゃまであるきます。（從家裡走到公司。）"
+      ]
+    }
+  ]
+}
