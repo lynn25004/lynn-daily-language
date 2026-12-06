@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let us deploy this IoT update after lunch.",
+      "example_zh": "我們午餐後再來部署這個物聯網更新吧。"
+    },
+    {
+      "word": "firmware",
+      "pos": "n.",
+      "meaning": "嵌入式韌體",
+      "example": "The new firmware fixed the sensor bug quickly.",
+      "example_zh": "新韌體很快就修復了感測器的小錯誤。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定的",
+      "example": "We need a reliable power source for solar energy.",
+      "example_zh": "我們需要一個可靠的太陽能電力來源。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "自動化處理",
+      "example": "AI tools can help us automate repetitive tasks.",
+      "example_zh": "AI 工具可以幫我們自動化重複的任務。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、改善效能",
+      "example": "I want to optimize the code for better speed.",
+      "example_zh": "我想優化程式碼以獲得更好的速度。"
+    },
+    {
+      "word": "rechargeable",
+      "pos": "adj.",
+      "meaning": "可充電的",
+      "example": "These rechargeable batteries last for a long time.",
+      "example_zh": "這些充電電池可以使用很長的時間。"
+    },
+    {
+      "word": "stability",
+      "pos": "n.",
+      "meaning": "穩定性",
+      "example": "System stability is crucial for renewable energy.",
+      "example_zh": "系統穩定性對再生能源來說至關重要。"
+    },
+    {
+      "word": "gadget",
+      "pos": "n.",
+      "meaning": "小型電子產品、小玩意",
+      "example": "He bought a cool smart home gadget yesterday.",
+      "example_zh": "他昨天買了一個很酷的智慧家庭小玩意。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的",
+      "example": "This green energy system is super efficient.",
+      "example_zh": "這個綠能系統超級有效率。"
+    },
+    {
+      "word": "debug",
+      "pos": "v.",
+      "meaning": "除錯、排除故障",
+      "example": "Debugging embedded systems takes a lot of focus.",
+      "example_zh": "對嵌入式系統除錯需要高度專注。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用來表示「讓某人做某事」或「叫別人幫忙處理事情」，在職場溝通或團隊協作中非常實用。",
+      "examples": [
+        "I had the team test the new IoT sensor. (我讓團隊測試了新的物聯網感測器。)",
+        "Can you have him update the firmware? (你可以叫他更新韌體嗎？)",
+        "We had the system send an alert automatically. (我們讓系統自動發送警報。)"
+      ]
+    },
+    {
+      "title": "used to 過去習慣的用法",
+      "rule": "用來描述過去經常發生但現在已經改變的習慣或狀態，很適合用在聊聊技術演進或個人經歷時使用。",
+      "examples": [
+        "I used to write all my code by hand. (我過去習慣手寫所有的程式碼。)",
+        "Solar panels used to be much more expensive. (太陽能板過去價格高昂許多。)",
+        "She used to work on embedded systems. (她以前是做嵌入式系統的。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、電力的",
+      "example": "きょうは 電気の じゅうでんを する。",
+      "example_zh": "今天要進行充電。"
+    },
+    {
+      "kana": "たいよう",
+      "kanji_romaji": "太陽 / taiyou",
+      "meaning": "太陽",
+      "example": "太陽の 光で 発電する。",
+      "example_zh": "用太陽光來發電。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "まいにち パソコンで 仕事を する。",
+      "example_zh": "每天用電腦工作。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "にほんごの 勉強は たのしい。",
+      "example_zh": "日文學習很有趣。"
+    },
+    {
+      "kana": "きかい",
+      "kanji_romaji": "機械 / kikai",
+      "meaning": "機械、設備",
+      "example": "この 機械は あたらしそう。",
+      "example_zh": "這個機械看起來很新。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子",
+      "example": "でんきじどうしゃは かんきょうに いい。",
+      "example_zh": "電動車對環境很好。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "ちょっと 時間が ありますか。",
+      "example_zh": "有一點時間嗎？"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假期",
+      "example": "日曜日は 会社の 休みだ。",
+      "example_zh": "星期天是公司的假日。"
+    },
+    {
+      "kana": "つうじょう",
+      "kanji_romaji": "通常 / tsuujou",
+      "meaning": "通常、一般",
+      "example": "通常は この モードで 使う。",
+      "example_zh": "通常是用這個模式。"
+    },
+    {
+      "kana": "あたらしい",
+      "kanji_romaji": "新しい / atarashii",
+      "meaning": "新的",
+      "example": "あたらしい アイデアを かんがえる。",
+      "example_zh": "思考新的點子。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "移動動詞的目的：名詞 + に + 行く/来る",
+      "rule": "表示「去（或來）做某事」，將動作名詞放在「に」前面，非常適合用在日常邀約或表達出門目的。",
+      "structure": "名词(動作性) + に + 行く/来る",
+      "examples": [
+        "会社に 仕事を しに 行く。(去公司工作。)",
+        "カフェに 勉強しに 行く。(去咖啡廳讀書。)"
+      ]
+    },
+    {
+      "title": "想要做某事：動詞(ます形) + たい",
+      "rule": "接在動詞ます形去掉「ます」後面，用來表達說話者自己「想要」做某個動作的強烈願望。",
+      "structure": "動詞ます形(去掉ます) + たい",
+      "examples": [
+        "新しい パソコンを 買いたい。(想要買新的電腦。)",
+        "もっと 日本語を 話したい。(想要說更多日文。)"
+      ]
+    }
+  ]
+}
