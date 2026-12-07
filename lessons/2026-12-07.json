@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let us deploy this IoT firmware update after lunch.",
+      "example_zh": "我們午餐後把這個物聯網韌體更新部署上去吧。"
+    },
+    {
+      "word": "renewable",
+      "pos": "adj.",
+      "meaning": "可再生的、環保的",
+      "example": "Solar power is a great renewable energy source.",
+      "example_zh": "太陽能是很棒的可再生能源。"
+    },
+    {
+      "word": "prompt",
+      "pos": "n.",
+      "meaning": "AI 指令提示詞",
+      "example": "Write a clever prompt to test this new AI tool.",
+      "example_zh": "寫個巧妙的提示詞來測試這個新 AI 工具。"
+    },
+    {
+      "word": "fluctuate",
+      "pos": "v.",
+      "meaning": "波動、上下起伏",
+      "example": "The sensor data starts to fluctuate weirdly now.",
+      "example_zh": "感測器資料現在開始怪異地波動了。"
+    },
+    {
+      "word": "bug",
+      "pos": "n.",
+      "meaning": "程式錯誤、軟體蟲子",
+      "example": "I finally fixed that annoying bug in the script.",
+      "example_zh": "我終於修好腳本裡那個討厭的 bug 了。"
+    },
+    {
+      "word": "efficiency",
+      "pos": "n.",
+      "meaning": "效率、效能",
+      "example": "We need to boost the energy efficiency here.",
+      "example_zh": "我們需要提升這裡的能源效率。"
+    },
+    {
+      "word": "syntax",
+      "pos": "n.",
+      "meaning": "程式語法結構",
+      "example": "Check the code syntax before compiling it.",
+      "example_zh": "編譯前先檢查一下程式碼語法。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "最佳化、優化處理",
+      "example": "AI tools can help us optimize this routine task.",
+      "example_zh": "AI 工具可以幫我們優化這個日常任務。"
+    },
+    {
+      "word": "safety",
+      "pos": "n.",
+      "meaning": "安全、安全性",
+      "example": "Renewable energy safety is our top priority.",
+      "example_zh": "再生能源安全是我們的首要任務。"
+    },
+    {
+      "word": "handy",
+      "pos": "adj.",
+      "meaning": "手邊的、好用的",
+      "example": "This small multimeter comes in handy today.",
+      "example_zh": "這支小型三用電表今天派上用場了。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用 have 加受動者與原形動詞，表示讓某人或某物幫忙做某事。",
+      "examples": [
+        "I had my teammate review the IoT code. (我讓隊友幫忙審查物聯網程式碼。)",
+        "Let us have the AI tool summarize the bug report. (我們讓 AI 工具來總結這個錯誤報告吧。)",
+        "She had the technician check the solar panel safety. (她請技術人員檢查太陽能板的安全。)"
+      ]
+    },
+    {
+      "title": "現在分詞當形容詞",
+      "rule": "運用動詞ing形式修飾名詞，生動表達人事物本身帶有的特質與狀態。",
+      "examples": [
+        "Working on renewable energy projects is exciting. (參與再生能源專案讓人感到振奮。)",
+        "We found some surprising data in the sensor log. (我們在感測器日誌中發現了一些驚人的數據。)",
+        "That flashing red light indicates a system warning. (那個閃爍的紅燈代表系統警告。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、電力",
+      "example": "でんきをけして、ねましょう。",
+      "example_zh": "關掉電燈，去睡覺吧。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうのしごとはもうすぐおわります。",
+      "example_zh": "今天的工作快要結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "新しいパソコンがほしいです。",
+      "example_zh": "想要一台新電腦。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち日本語をべんきょうします。",
+      "example_zh": "每天學習日文。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "いま、ちょっとじかんがありますか。",
+      "example_zh": "現在有一點時間嗎？"
+    },
+    {
+      "kana": "かいしゃ",
+      "kanji_romaji": "会社 / kaisha",
+      "meaning": "公司",
+      "example": "わたしの会社はIoTシステムをつくります。",
+      "example_zh": "我的公司製作物聯網系統。"
+    },
+    {
+      "kana": "つうしん",
+      "kanji_romaji": "通信 / tsuushin",
+      "meaning": "通訊、傳輸",
+      "example": "つうしんのテストをします。",
+      "example_zh": "要進行通訊測試。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子",
+      "example": "でんきじどうしゃはだんだんふえます。",
+      "example_zh": "電動車漸漸增加中。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假期",
+      "example": "しゅうまつはゆっくり休みます。",
+      "example_zh": "週末要好好休息。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看",
+      "example": "あしたのデータをみてください。",
+      "example_zh": "請看一下明天的數據。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "授受動詞「～をください」",
+      "structure": "名詞 + を + ください",
+      "rule": "向對方禮貌索取某物或請求提供協助時的經典句型。",
+      "examples": [
+        "コーヒーをください。 (請給我咖啡。)",
+        "そのデータをください。 (請給我那個數據。)"
+      ]
+    },
+    {
+      "title": "形容詞修飾名詞",
+      "structure": "い形容詞/な形容詞 + 名詞",
+      "rule": "直接將形容詞放在名詞前面，用來形容人事物的特徵。",
+      "examples": [
+        "あたらしいパソコン (新電腦)",
+        "しずかなへや (安靜的房間)"
+      ]
+    }
+  ]
+}
