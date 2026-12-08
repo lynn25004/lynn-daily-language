@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署、把軟體放到環境中運行",
+      "example": "I will deploy the new IoT firmware after lunch.",
+      "example_zh": "我午餐後會部署新的物聯網韌體。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、值得信賴的",
+      "example": "We need reliable sensors for this renewable energy project.",
+      "example_zh": "這個再生能源專案需要可靠的感測器。"
+    },
+    {
+      "word": "debug",
+      "pos": "v.",
+      "meaning": "除錯、找出程式碼中的問題",
+      "example": "Let's grab a coffee and debug this sensor issue together.",
+      "example_zh": "我們喝杯咖啡，一起除錯這個感測器問題吧。"
+    },
+    {
+      "word": "monitor",
+      "pos": "v.",
+      "meaning": "監控、隨時注意狀況",
+      "example": "AI tools can monitor the solar panel status easily.",
+      "example_zh": "AI 工具可以輕鬆監控太陽能板的狀態。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的、不浪費時間的",
+      "example": "Writing automation scripts makes my daily routine so efficient.",
+      "example_zh": "寫自動化腳本讓我的日常工作變得超有效率。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的、不會輕易故障的",
+      "example": "Is the network connection stable for the remote device?",
+      "example_zh": "遠端裝置的網路連線穩定嗎？"
+    },
+    {
+      "word": "update",
+      "pos": "n.",
+      "meaning": "更新、最新消息",
+      "example": "Do you have any quick updates on the embedded system task?",
+      "example_zh": "你有關於嵌入式系統任務的最新進度嗎？"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、讓效能變得更好",
+      "example": "We should optimize the battery life for this smart gadget.",
+      "example_zh": "我們應該為這個智慧小玩意優化電池續航力。"
+    },
+    {
+      "word": "backup",
+      "pos": "n.",
+      "meaning": "備份、替代方案",
+      "example": "Always keep a good backup before updating the system.",
+      "example_zh": "更新系統前一定要做好備份。"
+    },
+    {
+      "word": "routine",
+      "pos": "n.",
+      "meaning": "例行公事、日常作息",
+      "example": "Checking code logs is part of my morning routine.",
+      "example_zh": "檢查程式碼日誌是我早晨例行公事的一部分。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 let 的用法",
+      "rule": "用於表示「允許或讓某人做某事」，結構為 let + 受詞 + 原形動詞，語氣非常輕鬆口語。",
+      "examples": [
+        "Let me check the IoT sensor data right now. (讓我現在檢查一下物聯網感測器資料。)",
+        "Her boss let her work from home on rainy days. (她老闆讓她在雨天居家辦公。)",
+        "Let us know if you finish the Python script. (如果你寫完 Python 腳本記得告訴我們。)"
+      ]
+    },
+    {
+      "title": "表達頻率的副詞位置",
+      "rule": "像是 always、usually、often 等副詞，通常放在一般動詞前面、be 動詞或助動詞後面。",
+      "examples": [
+        "I usually debug my code with an AI assistant. (我通常會用 AI 助理幫我的程式碼除錯。)",
+        "The renewable energy system is always active. (再生能源系統總是處於運行狀態。)",
+        "He often drinks iced coffee during morning stand-ups. (他在早會時常喝冰咖啡。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、電燈",
+      "example": "へやの電気をつけてください。",
+      "example_zh": "請把房間的燈打開。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "私のパソコンはちょっと古いです。",
+      "example_zh": "我的電腦有點舊了。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうの仕事はもう終わりましたか。",
+      "example_zh": "今天的工作已經結束了嗎？"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休假、休息",
+      "example": "あしたは土曜日で休みです。",
+      "example_zh": "明天星期六放假。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "ちょっと時間をください。",
+      "example_zh": "請給我一點時間。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち日本語を勉強します。",
+      "example_zh": "我每天學習日文。"
+    },
+    {
+      "kana": "コーヒー",
+      "kanji_romaji": "koohii",
+      "meaning": "咖啡",
+      "example": "コーヒーを飲みながらコードを書きます。",
+      "example_zh": "我邊喝咖啡邊寫程式碼。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子",
+      "example": "その電気自動車はとても静かです。",
+      "example_zh": "那台電動車非常安靜。"
+    },
+    {
+      "kana": "あたらしき",
+      "kanji_romaji": "新しい / atarashii",
+      "meaning": "新的",
+      "example": "新しいセンサーを買いました。",
+      "example_zh": "我買了新的感測器。"
+    },
+    {
+      "kana": "かいます",
+      "kanji_romaji": "買います / kaimasu",
+      "meaning": "買",
+      "example": "あした新しいガジェットを買います。",
+      "example_zh": "我明天要買新的電子小玩意。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "指定人稱的主題助詞「は」",
+      "rule": "「は」讀作 wa，用來標示句子的主題，相當於中文的「大約是... / 至於...」。",
+      "structure": "名詞 + は + 形容詞 / 名詞です",
+      "examples": [
+        "わたしはエンジニアです。(我是工程師。)",
+        "きょうの天気は晴れです。(今天的天氣是晴天。)"
+      ]
+    },
+    {
+      "title": "動作對象的受詞助詞「を」",
+      "rule": "「を」讀作 o，放在及物動詞前面，用來表示動作直接作用的受詞。",
+      "structure": "名詞 + を + 動詞(ます)",
+      "examples": [
+        "コーヒーを飲みます。(喝咖啡。)",
+        "日本語の本を読みます。(看日文書籍。)"
+      ]
+    }
+  ]
+}
