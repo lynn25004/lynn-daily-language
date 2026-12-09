@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let's deploy the new IoT firmware update today.",
+      "example_zh": "我們今天來部署新的物聯網韌體更新吧。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "將流程自動化",
+      "example": "I want to automate my smart home lights.",
+      "example_zh": "我想把我的智慧家庭燈光自動化。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定運作的",
+      "example": "We need a reliable power source for solar energy.",
+      "example_zh": "我們需要一個可靠的太陽能電力來源。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的、省時的",
+      "example": "This AI tool makes coding much more efficient.",
+      "example_zh": "這個 AI 工具讓寫程式變得更有效率。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化程式或效能",
+      "example": "Let's optimize the memory usage for this chip.",
+      "example_zh": "我們來優化這顆晶體的記憶體用量吧。"
+    },
+    {
+      "word": "debug",
+      "pos": "v.",
+      "meaning": "除錯、找出程式錯誤",
+      "example": "I spent two hours trying to debug this sensor.",
+      "example_zh": "我花了两小时試著對這個感測器除錯。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的、不易故障的",
+      "example": "Is the internet connection stable enough now?",
+      "example_zh": "現在網路連線夠穩定嗎？"
+    },
+    {
+      "word": "upgrade",
+      "pos": "v.",
+      "meaning": "升級系統或硬體",
+      "example": "We should upgrade the server before next week.",
+      "example_zh": "我們應該在下週之前升級伺服器。"
+    },
+    {
+      "word": "monitor",
+      "pos": "v.",
+      "meaning": "監控數據或狀態",
+      "example": "Use this dashboard to monitor battery health.",
+      "example_zh": "用這個儀表板來監控電池健康度。"
+    },
+    {
+      "word": "seamless",
+      "pos": "adj.",
+      "meaning": "無縫的、順暢的",
+      "example": "The transition to renewable energy should be seamless.",
+      "example_zh": "轉換到再生能源的過程應該要無縫接軌。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 make 的用法",
+      "rule": "用來表示「強迫或促使某人/某物做某事」，結構為 make + 受詞 + 動詞原形（不加 to）。",
+      "examples": [
+        "This AI tool makes coding much faster.（這個 AI 工具讓寫程式快多了。）",
+        "My boss made me rewrite the whole script.（我老闆逼我重寫整個腳本。）",
+        "Cold weather makes the battery drain quickly.（寒冷天氣讓電池耗電很快。）"
+      ]
+    },
+    {
+      "title": "用 be supposed to 表達預期或規定",
+      "rule": "表示「按計畫應該要做某事」或「被期望做到某事」，口語中非常常用。",
+      "examples": [
+        "We are supposed to test the sensor at noon.（我們本來應該在中午測試感測器的。）",
+        "This update is supposed to fix the bug.（這次更新應該要修復這個臭蟲。）",
+        "You aren't supposed to touch that live wire.（你本來就不該碰那條帶電的電線。）"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、電燈",
+      "example": "へやの電気をつけてください。",
+      "example_zh": "請把房間的燈打開。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうの仕事はもうおわりました。",
+      "example_zh": "今天的工作已經結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "新しいパソコンがほしいです。",
+      "example_zh": "我想要一台新電腦。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作、建造",
+      "example": "あたらしいアプリを作っています。",
+      "example_zh": "我正在製作新的應用程式。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "wakaru",
+      "meaning": "明白、了解",
+      "example": "このエラーの意味がわかりません。",
+      "example_zh": "我不懂這個錯誤的意思。"
+    },
+    {
+      "kana": "やすむ",
+      "kanji_romaji": "休む / yasumu",
+      "meaning": "休息、請假",
+      "example": "あしたは会社を休みます。",
+      "example_zh": "我明天公司要請假休息。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "テストの時間がたりません。",
+      "example_zh": "考試時間不夠。"
+    },
+    {
+      "kana": "べんり",
+      "kanji_romaji": "便利 / benri",
+      "meaning": "方便的",
+      "example": "このAIツールはとても便利です。",
+      "example_zh": "這個 AI 工具非常方便。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看、觀看",
+      "example": "モニターのデータをみてください。",
+      "example_zh": "請看一下螢幕上的數據。"
+    },
+    {
+      "kana": "きょう",
+      "kanji_romaji": "今日 / kyou",
+      "meaning": "今天",
+      "example": "今日はコーヒーを三杯のみました。",
+      "example_zh": "我今天喝了三杯咖啡。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "名詞 + を + 動詞（他動詞）",
+      "structure": "名詞 + を + 動詞(ます形等)",
+      "rule": "「を」用來標示動作的受詞（也就是動作直接影響的對象），非常基礎好用。",
+      "examples": [
+        "コーヒーを飲みます。（喝咖啡。）",
+        "プログラムを作ります。（製作程式。）"
+      ]
+    },
+    {
+      "title": "否定句：名詞 + ではありません",
+      "structure": "名詞 + ではありません",
+      "rule": "用於 N5 的基本否定句型，表示「不是……」，相當於英文的 is not。",
+      "examples": [
+        "これはバグではありません。（這不是臭蟲。）",
+        "私はエンジニアです…いや、学生ではありません。（我是工程師……不，我不是學生。）"
+      ]
+    }
+  ]
+}
