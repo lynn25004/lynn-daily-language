@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署、把軟體上線",
+      "example": "Let's deploy the new IoT firmware after lunch.",
+      "example_zh": "我們午餐後把新的物聯網韌體部署上去吧。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、使最完美",
+      "example": "We need to optimize the power usage of the sensor.",
+      "example_zh": "我們需要優化這個感測器的功耗。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定度高的",
+      "example": "Green energy systems must be super reliable.",
+      "example_zh": "綠能系統必須要非常可靠。"
+    },
+    {
+      "word": "seamless",
+      "pos": "adj.",
+      "meaning": "無縫的、流暢的",
+      "example": "AI tools make our daily coding workflow seamless.",
+      "example_zh": "AI 工具讓我們的日常寫扣流程非常流暢。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "自動化",
+      "example": "I want to automate this repetitive testing process.",
+      "example_zh": "我想把這個重複的測試流程自動化。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的",
+      "example": "Is the Wi-Fi connection stable enough for the test?",
+      "example_zh": "Wi-Fi 連線穩定到足以進行測試嗎？"
+    },
+    {
+      "word": "upgrade",
+      "pos": "v.",
+      "meaning": "升級",
+      "example": "Remember to upgrade your operating system today.",
+      "example_zh": "記得今天要把你的作業系統升級一下。"
+    },
+    {
+      "word": "feedback",
+      "pos": "n.",
+      "meaning": "回饋意見、反應",
+      "example": "Thanks for the great feedback on my code patch.",
+      "example_zh": "謝謝你對我的程式碼補丁給予這麼棒的建議。"
+    },
+    {
+      "word": "deadline",
+      "pos": "n.",
+      "meaning": "最後期限、截止日",
+      "example": "Our project deadline is pushed to next Friday.",
+      "example_zh": "我們的專案截止日延到下週五了。"
+    },
+    {
+      "word": "collaborate",
+      "pos": "v.",
+      "meaning": "合作、協同作業",
+      "example": "It is fun to collaborate with global engineers.",
+      "example_zh": "與全球工程師合作是一件很有趣的事。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用 have + 受詞 + p.p. 表示「讓某事被做好」，在工程師日常回報工作進度時超級實用。",
+      "examples": [
+        "I had the system updated yesterday. (我昨天請人把系統更新了。)",
+        "She had the sensor fixed this morning. (她今天早上把感測器修好了。)",
+        "We will have the code reviewed soon. (我們待會就會請人審查程式碼。)"
+      ]
+    },
+    {
+      "title": "表目的的不定詞 to do",
+      "rule": "在動詞後面加上 to + 原形動詞，用來自然地說明你「為了做什麼」而執行某個動作。",
+      "examples": [
+        "I use AI tools to write scripts faster. (我用 AI 工具來更快寫出腳本。)",
+        "We checked the logs to find the bug. (我們檢查日誌來找出這個臭蟲。)",
+        "He stayed late to finish the deployment. (他留得很晚來完成部署工作。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうのしごとはもうおわりました。",
+      "example_zh": "今天的工作已經結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "あたらしいパソコンがほしいです。",
+      "example_zh": "我想要一台新電腦。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち日本語のべんきょうをします。",
+      "example_zh": "我每天都學習日文。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "いま、ちょっとじかんがありますか。",
+      "example_zh": "現在有一點時間嗎？"
+    },
+    {
+      "kana": "かいしゃ",
+      "kanji_romaji": "会社 / kaisha",
+      "meaning": "公司",
+      "example": "わたしはITの会社で働いています。",
+      "example_zh": "我在一間 IT 公司工作。"
+    },
+    {
+      "kana": "えいご",
+      "kanji_romaji": "英語 / eigo",
+      "meaning": "英語",
+      "example": "エンジニアには英語が大切です。",
+      "example_zh": "對工程師來說英語很重要。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休假、休息",
+      "example": "あしたは土曜日で休みです。",
+      "example_zh": "明天是星期六放假。"
+    },
+    {
+      "kana": "コーヒー",
+      "kanji_romaji": "ko-hi-",
+      "meaning": "咖啡",
+      "example": "コーヒーを飲みながらプログラムを書きます。",
+      "example_zh": "一邊喝咖啡一邊寫程式。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子（可聯想IoT車聯網）",
+      "example": "電気の車はとても静かです。",
+      "example_zh": "電動車非常安靜。"
+    },
+    {
+      "kana": "せんせい",
+      "kanji_romaji": "先生 / sensei",
+      "meaning": "老師",
+      "example": "先生、質問があります。",
+      "example_zh": "老師，我有問題想問。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "N5 基本授受表現：〜をください",
+      "structure": "名詞 + を + ください",
+      "rule": "向對方禮貌索取某個物品時使用的句型，買咖啡或請求資料時超好用。",
+      "examples": [
+        "コーヒーをください。(請給我一杯咖啡。)",
+        "水をください。(請給我水。)"
+      ]
+    },
+    {
+      "title": "N5 移動方向：〜へ行きます",
+      "structure": "場所名詞 + へ + 行きます (ikimasu)",
+      "rule": "表示「移動到某個地方去」，出差或通勤時一定會用到的基本句型。",
+      "examples": [
+        "会社へ行きます。(去公司。)",
+        "日本へ行きたいです。(想去日本。)"
+      ]
+    }
+  ]
+}
