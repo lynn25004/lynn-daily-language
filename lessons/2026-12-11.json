@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署、把軟體上線",
+      "example": "Let us deploy this IoT firmware update before lunch.",
+      "example_zh": "我們趁吃午餐前把這個物聯網韌體更新部署上去吧。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定運作的",
+      "example": "We need a reliable power source for renewable energy systems.",
+      "example_zh": "再生能源系統需要一個穩定可靠的電源。"
+    },
+    {
+      "word": "debug",
+      "pos": "v.",
+      "meaning": "除錯、找出程式問題",
+      "example": "I spent two hours trying to debug this smart sensor bug.",
+      "example_zh": "我花了两小时试图除掉這個智慧感測器的臭蟲。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、讓系統更好",
+      "example": "AI tools can help us optimize our embedded code easily.",
+      "example_zh": "AI 工具可以輕鬆幫我們優化嵌入式程式碼。"
+    },
+    {
+      "word": "deadline",
+      "pos": "n.",
+      "meaning": "最後期限、死線",
+      "example": "Can we finish this hardware test before the Friday deadline?",
+      "example_zh": "我們能在週五死線前完成這個硬體測試嗎？"
+    },
+    {
+      "word": "monitor",
+      "pos": "v.",
+      "meaning": "監控、隨時注意狀況",
+      "example": "This sensor helps us monitor solar panel safety remotely.",
+      "example_zh": "這個感測器幫我們遠端監控太陽能板的安全。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的、省時的",
+      "example": "Writing modular code makes development much more efficient.",
+      "example_zh": "寫模組化程式碼會讓開發效率高很多。"
+    },
+    {
+      "word": "upgrade",
+      "pos": "v.",
+      "meaning": "升級系統或硬體設備",
+      "example": "We should upgrade the microcontroller to handle more tasks.",
+      "example_zh": "我們應該升級微控制器來處理更多任務。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的、不易當機的",
+      "example": "Make sure the Wi-Fi connection is stable during testing.",
+      "example_zh": "測試時請確保 Wi-Fi 連線是穩定的。"
+    },
+    {
+      "word": "prototype",
+      "pos": "n.",
+      "meaning": "原型機、測試樣品",
+      "example": "The hardware prototype looks awesome and works well.",
+      "example_zh": "這台硬體原型機看起來超棒而且運作良好。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 make 的用法",
+      "rule": "用於表示「強迫或促使某人事物做某事」，結構為 make + 受詞 + 原形動詞，在工程溝通中常用來表達讓系統或團隊運作。",
+      "examples": [
+        "This tool makes debugging much easier. (這個工具讓除錯變得容易多了)",
+        "The manager made us rewrite the code. (經理叫我們重寫程式碼)",
+        "AI tools make coding more fun. (AI 工具讓寫程式更有趣)"
+      ]
+    },
+    {
+      "title": "用 try to 表達嘗試做某事",
+      "rule": "強調付出努力去達成某個動作，後面接原形動詞，非常適合用在工程師描述自己正在努力解決問題的情境。",
+      "examples": [
+        "I am trying to fix this sensor bug. (我正在努力修復這個感測器臭蟲)",
+        "She tried to optimize the firmware. (他試著優化韌體)",
+        "We are trying to meet the deadline. (我們正努力趕上死線)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、電燈",
+      "example": "へやの電気をつけてください。",
+      "example_zh": "請把房間的燈打開。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうの仕事はもうおわりました。",
+      "example_zh": "今天的工作已經結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "新しいパソコンがほしいです。",
+      "example_zh": "我想要一台新電腦。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作、建造",
+      "example": "プログラムを作ります。",
+      "example_zh": "我要寫（製作）程式。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看、觀看",
+      "example": "エラーの画面を見ます。",
+      "example_zh": "看一下錯誤畫面。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假期",
+      "example": "きょうは金曜日ですが、休みではありません。",
+      "example_zh": "今天是星期五，但不是休假日。"
+    },
+    {
+      "kana": "あたらしい",
+      "kanji_romaji": "新しい / atarashii",
+      "meaning": "新的",
+      "example": "新しいセンサーを買いました。",
+      "example_zh": "我買了新的感測器。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "wakaru",
+      "meaning": "明白、懂",
+      "example": "このエラーがわかりますか。",
+      "example_zh": "你懂這個錯誤訊息嗎？"
+    },
+    {
+      "kana": "しゃ员",
+      "kanji_romaji": "社員 / shain",
+      "meaning": "公司職員",
+      "example": "彼はエンジニアの社員です。",
+      "example_zh": "他是工程師員工。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "テストの時間です。",
+      "example_zh": "是測試的時間了。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "N5 授受動詞：～をください",
+      "rule": "向對方索取物品時使用的禮貌句型，表示「請給我某物」，在日常與職場實用度極高。",
+      "structure": "名詞 + を + ください",
+      "examples": [
+        "水をください。(請給我水)",
+        "新しいパソコンをください。(請給我一台新電腦)"
+      ]
+    },
+    {
+      "title": "N5 形容詞修飾名詞",
+      "rule": "い形容詞可以直接放在名詞前面來修飾該名詞，不需加任何助詞，非常直觀好記。",
+      "structure": "い形容詞(原形) + 名詞",
+      "examples": [
+        "新しいセンサー (新感測器)",
+        "高いビル (高大的大樓)"
+      ]
+    }
+  ]
+}
