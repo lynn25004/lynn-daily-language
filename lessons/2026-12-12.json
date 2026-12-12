@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let us deploy this IoT update after lunch.",
+      "example_zh": "我們午餐後再來部署這個物聯網更新吧。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "使自動化",
+      "example": "I want to automate my daily smart home routines.",
+      "example_zh": "我想把我的日常智慧家庭行程自動化。"
+    },
+    {
+      "word": "firmware",
+      "pos": "n.",
+      "meaning": "韌體",
+      "example": "The new firmware patch fixes the sensor bug.",
+      "example_zh": "新的韌體修補程式修復了感測器錯誤。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定運作的",
+      "example": "Renewable energy grids need to be very reliable.",
+      "example_zh": "再生能源電網必須非常可靠。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、使最有效率",
+      "example": "AI tools can help us optimize the code faster.",
+      "example_zh": "AI 工具可以幫我們更快地優化程式碼。"
+    },
+    {
+      "word": "debug",
+      "pos": "v.",
+      "meaning": "除錯、除蟲",
+      "example": "Debugging embedded systems always takes patience.",
+      "example_zh": "對嵌入式系統進行除錯總是需要耐心。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的",
+      "example": "This green energy setup is super efficient.",
+      "example_zh": "這個綠能裝置超級有效率。"
+    },
+    {
+      "word": "integrate",
+      "pos": "v.",
+      "meaning": "整合、結合",
+      "example": "We need to integrate the sensor data smoothly.",
+      "example_zh": "我們需要順暢地整合感測器數據。"
+    },
+    {
+      "word": "backup",
+      "pos": "n.",
+      "meaning": "備份",
+      "example": "Always keep a backup before flashing the chip.",
+      "example_zh": "燒錄晶片前一定要先備份。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的",
+      "example": "The Wi-Fi connection looks pretty stable today.",
+      "example_zh": "今天的 Wi-Fi 連線看起來挺穩定的。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 let 的用法",
+      "rule": "用於表示允許某人或某事做某動作，句型為 let + 受詞 + 原形動詞，語氣輕鬆自然。",
+      "examples": [
+        "Let me check the IoT dashboard for you.（讓我幫你檢查一下物聯網儀表板。）",
+        "Let the AI tool write the boilerplate code.（讓 AI 工具來寫重複的樣板程式碼吧。）",
+        "Her boss let her work from home on Friday.（她老闆讓她星期五在家工作。）"
+      ]
+    },
+    {
+      "title": "用 used to 表過去的習慣",
+      "rule": "用來描述過去經常發生但現在已經改變的習慣或狀態，後面接原形動詞。",
+      "examples": [
+        "I used to write all firmware in C only.（我以前寫韌體都只用 C 語言。）",
+        "We used to test sensors manually every morning.（我們以前每天早上都手動測試感測器。）",
+        "He didn't use to like AI coding assistants.（他以前不太喜歡 AI 寫程式助手。）"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、電燈",
+      "example": "へやの電気をつけてください。",
+      "example_zh": "請把房間的燈打開。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "新しいパソコンでプログラムを書きます。",
+      "example_zh": "我要用新電腦寫程式。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち日本語を勉強しています。",
+      "example_zh": "我每天都在學日文。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうの仕事はもうすぐ終わります。",
+      "example_zh": "今天的工作快要結束了。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "ちょっと時間をくれませんか。",
+      "example_zh": "可以給我一點時間嗎？"
+    },
+    {
+      "kana": "つうしん",
+      "kanji_romaji": "通信 / tsuushin",
+      "meaning": "通訊、傳輸",
+      "example": "このセンサーの通信は安定しています。",
+      "example_zh": "這個感測器的通訊很穩定。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假期",
+      "example": "しゅうまつはゆっくり休みます。",
+      "example_zh": "週末要好好休息。"
+    },
+    {
+      "kana": "つくえ",
+      "kanji_romaji": "机 / tsukue",
+      "meaning": "書桌、桌子",
+      "example": "机の上にキーボードがあります。",
+      "example_zh": "桌子上有一個鍵盤。"
+    },
+    {
+      "kana": "あたらしい",
+      "kanji_romaji": "新しい / atarashii",
+      "meaning": "新的",
+      "example": "新しいガジェットを買いたいです。",
+      "example_zh": "我想買新的 3C 小玩意。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "wakaru",
+      "meaning": "明白、了解",
+      "example": "エラーの原因がわかりました。",
+      "example_zh": "我知道錯誤的原因了。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "授受動詞「〜をください」",
+      "structure": "名詞 + を + ください",
+      "rule": "向對方禮貌索取某物或請求幫助時使用，意思是「請給我...」。",
+      "examples": [
+        "コーヒーを一杯ください。（請給我一杯咖啡。）",
+        "その資料をメールでください。（請把那個資料用郵件發給我。）"
+      ]
+    },
+    {
+      "title": "希望表達「〜たいです」",
+      "structure": "動詞(ます形去掉ます) + たいです",
+      "rule": "用來表達自己「想要做某個動作」，是非常實用且基礎的意願表現。",
+      "examples": [
+        "日本へ行って、温泉に入りたいです。（我想去日本泡溫泉。）",
+        "もっと上手に日本語を話したいです。（我想把日文說得更好聽。）"
+      ]
+    }
+  ]
+}
