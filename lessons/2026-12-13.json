@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let's deploy the new firmware update before lunch.",
+      "example_zh": "我們在吃午餐前把新的韌體更新部署上去吧。"
+    },
+    {
+      "word": "seamless",
+      "pos": "adj.",
+      "meaning": "無縫的，流暢的",
+      "example": "We need a seamless connection for our IoT devices.",
+      "example_zh": "我們需要為物聯網設備建立流暢的連接。"
+    },
+    {
+      "word": "bottleneck",
+      "pos": "n.",
+      "meaning": "瓶頸，塞車處",
+      "example": "This slow API call is the main bottleneck.",
+      "example_zh": "這個緩慢的 API 呼叫是主要的系統瓶頸。"
+    },
+    {
+      "word": "robust",
+      "pos": "adj.",
+      "meaning": "強健的，穩固的",
+      "example": "Green energy systems must be robust against storms.",
+      "example_zh": "綠能系統必須具備抵禦暴風雨的強健性。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "自動化",
+      "example": "I use AI tools to automate my daily reports.",
+      "example_zh": "我用 AI 工具來自動化處理我的日常報告。"
+    },
+    {
+      "word": "glitch",
+      "pos": "n.",
+      "meaning": "小故障，小差錯",
+      "example": "There is a small glitch in the sensor code.",
+      "example_zh": "感測器的程式碼裡有一個小故障。"
+    },
+    {
+      "word": "streamline",
+      "pos": "v.",
+      "meaning": "簡化，使效率化",
+      "example": "This script will streamline our workflow.",
+      "example_zh": "這個腳本會讓我們的的工作流程更有效率。"
+    },
+    {
+      "word": "prototype",
+      "pos": "n.",
+      "meaning": "原型機，樣品",
+      "example": "My smart home prototype is working great.",
+      "example_zh": "我的智慧家庭原型機運作得超棒。"
+    },
+    {
+      "word": "tweak",
+      "pos": "v.",
+      "meaning": "微調，稍作修改",
+      "example": "Just tweak the settings for better power saving.",
+      "example_zh": "稍微調整一下設定就能更省電。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的，可信賴的",
+      "example": "We need reliable data for safety analysis.",
+      "example_zh": "我們需要可靠的數據來做安全分析。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用來表示「讓某人或某物做某事」，在工程師日常中經常用來交代助理或系統執行任務。",
+      "examples": [
+        "I had the server restart automatically.（我讓伺服器自動重新啟動。）",
+        "Can you have the script run faster?（你可以讓這個腳本跑快一點嗎？）",
+        "She had her colleague check the code.（她叫同事幫忙檢查程式碼。）"
+      ]
+    },
+    {
+      "title": "現在分詞當形容詞修飾",
+      "rule": "使用 V-ing 形容詞來描述某事物本身具有的特質，常拿來形容系統、程式或工具帶給人的感受。",
+      "examples": [
+        "The new debugging tool is quite amazing.（這個新的除錯工具相當令人驚豔。）",
+        "We are working on a challenging IoT project.（我們正在進行一個具挑戰性的物聯網專案。）",
+        "That unexpected error was really annoying.（那個非預期的錯誤真的讓人很煩躁。）"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうのしごとはもうおわりました。",
+      "example_zh": "今天的工作已經結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "あたらしいパソコンがほしいです。",
+      "example_zh": "我想要一台新電腦。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作，建造",
+      "example": "えんじぇにあはプログラムをつくります。",
+      "example_zh": "工程師會製作程式。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子，汽車",
+      "example": "でんきじどうしゃはかんきょうによいです。",
+      "example_zh": "電動車對環境很好。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "べんきょうするじかんがありません。",
+      "example_zh": "沒有時間學習。"
+    },
+    {
+      "kana": "べんり",
+      "kanji_romaji": "便利 / benri",
+      "meaning": "方便的",
+      "example": "えーあいどうぐはとてもべんりです。",
+      "example_zh": "AI 工具非常方便。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休假，休息",
+      "example": "にちようびはやすみです。",
+      "example_zh": "星期天是假日。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看",
+      "example": "がめんのエラーをみます。",
+      "example_zh": "我看著畫面的錯誤。"
+    },
+    {
+      "kana": "はしる",
+      "kanji_romaji": "走る / hashiru",
+      "meaning": "跑，運轉",
+      "example": "ろぼっとがはしっています。",
+      "example_zh": "機器人在奔跑（運轉）。"
+    },
+    {
+      "kana": "きれい",
+      "kanji_romaji": "kirei",
+      "meaning": "乾淨的，漂亮的",
+      "example": "コードをきれいにかきます。",
+      "example_zh": "我把程式碼寫得乾淨整潔。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "～たい（想要做某事）",
+      "structure": "動詞(ます形去掉ます) + たい",
+      "rule": "表達說話者自己的願望或想做的事情，N5 超級實用的動詞變化。",
+      "examples": [
+        "にほんごをべんきょうしたいです。（我想要學日文。）",
+        "あたらしいいおとのはじむをかいたいです。（我想寫新的 IoT 程式碼。）"
+      ]
+    },
+    {
+      "title": "～てください（請做某事）",
+      "structure": "動詞(て形) + ください",
+      "rule": "向對方提出請求或拜託時使用的句型，語氣禮貌且實用。",
+      "examples": [
+        "このプログラムをみてください。（請看一下這個程式。）",
+        "もういちどおねがいします。（請再一次。）"
+      ]
+    }
+  ]
+}
