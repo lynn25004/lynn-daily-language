@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let us deploy this IoT firmware update after lunch.",
+      "example_zh": "我們午餐後把這個物聯網韌體更新部署上去吧。"
+    },
+    {
+      "word": "seamless",
+      "pos": "adj.",
+      "meaning": "無縫的，流暢的",
+      "example": "We want a seamless connection between solar panels and the app.",
+      "example_zh": "我們希望太陽能板和應用程式之間能有流暢的連接。"
+    },
+    {
+      "word": "bug",
+      "pos": "n.",
+      "meaning": "程式錯誤，小問題",
+      "example": "I spent two hours tracking down a stubborn bug.",
+      "example_zh": "我花了两小时追踪一個棘手的程式錯誤。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化，最佳化",
+      "example": "AI tools can help us optimize the energy consumption code.",
+      "example_zh": "人工智慧工具可以幫助我們優化能源消耗的程式碼。"
+    },
+    {
+      "word": "routine",
+      "pos": "n.",
+      "meaning": "例行公事，日常作息",
+      "example": "Checking sensor logs is part of my morning routine.",
+      "example_zh": "檢查感測器日誌是我早晨例行公事的一部分。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的，可信賴的",
+      "example": "Renewable energy systems must be extremely reliable.",
+      "example_zh": "再生能源系統必須極度可靠。"
+    },
+    {
+      "word": "urgent",
+      "pos": "adj.",
+      "meaning": "緊急的，迫切的",
+      "example": "Is this server issue urgent or can it wait until tomorrow?",
+      "example_zh": "這個伺服器問題很緊急，還是可以等到明天？"
+    },
+    {
+      "word": "collaborate",
+      "pos": "v.",
+      "meaning": "合作，協力",
+      "example": "Engineers often collaborate with designers to build neat UI.",
+      "example_zh": "工程師經常與設計師合作來打造簡潔的介面。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的",
+      "example": "Writing modular code makes development much more efficient.",
+      "example_zh": "寫模組化程式碼會讓開發有效率得多。"
+    },
+    {
+      "word": "refresh",
+      "pos": "v.",
+      "meaning": "重新整理，使恢復精神",
+      "example": "Take a short walk outside to refresh your mind.",
+      "example_zh": "去外面散個短步來放鬆一下思緒吧。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用來表達「叫某人做某事」或「讓某事被做好」，在工程日常中經常用來交代任務或溝通進度。",
+      "examples": [
+        "I will have the technician check the solar inverter tomorrow. (我明天會請技師檢查太陽能逆變器。)",
+        "Can you have this report ready by 3 PM? (你能在下午三點前準備好這份報告嗎？)",
+        "She had her laptop repaired over the weekend. (她利用週末把筆電修好了。)"
+      ]
+    },
+    {
+      "title": "現在完成進行式 (Present Perfect Continuous)",
+      "rule": "強調某個動作從過去開始一直持續到現在，很適合用來描述工程師除蟲或開發專案耗費的時間。",
+      "examples": [
+        "I have been debugging this IoT sensor for three hours. (我除這個物聯網感測器的蟲已經三個小時了。)",
+        "We have been working on the renewable energy project all week. (我們整個星期都在忙再生能源專案。)",
+        "He has been learning Japanese since last year. (他從去年開始就一直在學日文。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電，燈",
+      "example": "へやの電気をつけてください。",
+      "example_zh": "請把房間的燈打開。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうの仕事はもうおわりました。",
+      "example_zh": "今天的工作已經結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "新しいパソコンがほしいです。",
+      "example_zh": "我想要一台新電腦。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作，建造",
+      "example": "プログラミングでシステムを作ります。",
+      "example_zh": "用程式設計來製作系統。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "wakaru",
+      "meaning": "明白，懂",
+      "example": "日本語のルールが少しわかりました。",
+      "example_zh": "日文的規則稍微懂了一點。"
+    },
+    {
+      "kana": "あした",
+      "kanji_romaji": "明日 / ashita",
+      "meaning": "明天",
+      "example": "あしたは会社で会議があります。",
+      "example_zh": "明天公司有會議。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息，假期",
+      "example": "しゅうまつはゆっくり休みます。",
+      "example_zh": "週末要好好休息。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看",
+      "example": "センサーのデータをモニターで見る。",
+      "example_zh": "在螢幕上看感測器的數據。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいばん日本語を勉強します。",
+      "example_zh": "我每天晚上學日文。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "ちょっと時間をください。",
+      "example_zh": "請給我一點時間。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "N5 授受動詞：〜をください",
+      "rule": "當向對方索取或要求某個物品時使用，是非常實用且客氣的日常表現。",
+      "structure": "名詞 + を + ください",
+      "examples": [
+        "コーヒーを一杯ください。(請給我一杯咖啡。)",
+        "その資料をください。(請給我那份資料。)"
+      ]
+    },
+    {
+      "title": "N5 否定句結尾：〜ではありません",
+      "rule": "用於名詞句的否定，表示「不是……」，在自我介紹或說明狀況時經常用到。",
+      "structure": "名詞 + ではありません",
+      "examples": [
+        "私は学生ではありません、エンジニアです。(我不是學生，我是工程師。)",
+        "今日は日曜日ではありません。(今天不是星期日。)"
+      ]
+    }
+  ]
+}
