@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let us deploy this IoT firmware update today.",
+      "example_zh": "我們今天來部署這個物聯網韌體更新吧。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定的",
+      "example": "We need a reliable power source for solar systems.",
+      "example_zh": "我們需要為太陽能系統準備可靠的電源。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、改善效率",
+      "example": "This AI tool can optimize our daily coding workflow.",
+      "example_zh": "這個 AI 工具可以優化我們日常的寫程式工作流程。"
+    },
+    {
+      "word": "routine",
+      "pos": "n.",
+      "meaning": "例行公事、日常習慣",
+      "example": "Checking sensor logs is part of my morning routine.",
+      "example_zh": "檢查感測器日誌是我早晨例行公事的一部分。"
+    },
+    {
+      "word": "deadline",
+      "pos": "n.",
+      "meaning": "最後期限、截止日",
+      "example": "Can we finish the smart grid project before the deadline?",
+      "example_zh": "我們能在截止日前完成智慧電網專案嗎？"
+    },
+    {
+      "word": "prototype",
+      "pos": "n.",
+      "meaning": "原型機、樣品",
+      "example": "My embedded system prototype works surprisingly well.",
+      "example_zh": "我的嵌入式系統原型機運作得意外順暢。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的",
+      "example": "Writing modular code makes debugging much more efficient.",
+      "example_zh": "寫模組化程式碼能讓除錯有效率得多。"
+    },
+    {
+      "word": "collaborate",
+      "pos": "v.",
+      "meaning": "合作、協力",
+      "example": "I like to collaborate with hardware engineers on IoT gear.",
+      "example_zh": "我喜歡和硬體工程師合作開發物聯網設備。"
+    },
+    {
+      "word": "feedback",
+      "pos": "n.",
+      "meaning": "回饋、意見",
+      "example": "Thanks for your great feedback on my AI script.",
+      "example_zh": "謝謝你對我的 AI 腳本給出很棒的建議。"
+    },
+    {
+      "word": "upgrade",
+      "pos": "v.",
+      "meaning": "升級、提升",
+      "example": "We should upgrade our renewable energy monitoring tools.",
+      "example_zh": "我們應該升級再生能源的監控工具。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用来表達「讓某人做某事」或「請別人幫忙處理事情」，在職場溝通或日常對話中非常實用。",
+      "examples": [
+        "I will have the junior engineer fix the bug. (我會叫菜鳥工程師去修這個蟲。)",
+        "Can you have the system report ready by Friday? (你能在星期五前準備好系統報告嗎？)",
+        "She had her laptop upgraded yesterday. (她昨天把筆電拿去升級了。)"
+      ]
+    },
+    {
+      "title": "用 used to 表過去習慣",
+      "rule": "用來描述過去經常發生、但現在已經改變的習慣或狀態，帶點懷念或今昔對比的語氣。",
+      "examples": [
+        "I used to write all my code in C. (我以前習慣用 C 語言寫所有程式碼。)",
+        "We didn't use to use AI tools for testing. (我們以前不用 AI 工具來做測試。)",
+        "Did you use to work with embedded systems? (你以前經常接觸嵌入式系統嗎？)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうのしごとはもうすぐおわります。",
+      "example_zh": "今天的工作快要結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "あたらしいパソコンでプログラムをつくります。",
+      "example_zh": "我要用新電腦寫程式。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "ちょっとじかんをください。",
+      "example_zh": "請給我一點時間。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、休假",
+      "example": "きんようびのよるはゆっくりやすみます。",
+      "example_zh": "星期五晚上要好好休息。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち日本語のべんきょうをします。",
+      "example_zh": "我每天都學日文。"
+    },
+    {
+      "kana": "つうじょう",
+      "kanji_romaji": "通常 / tsuujou",
+      "meaning": "通常、一般",
+      "example": "つうじょう、システムはえんかくでかんりします。",
+      "example_zh": "通常系統都是遠端管理的。"
+    },
+    {
+      "kana": "エネ",
+      "kanji_romaji": "ene",
+      "meaning": "能源（簡稱）",
+      "example": "さいせいえねるぎーについてしらべます。",
+      "example_zh": "我來查一下關於再生能源的事。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "wakaru",
+      "meaning": "懂、明白",
+      "example": "エンジニアのいみがわかりますか。",
+      "example_zh": "你知道工程師是什麼意思嗎？"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作、建造",
+      "example": "あたらしいIoTシステムをつくっています。",
+      "example_zh": "我正在打造新的物聯網系統。"
+    },
+    {
+      "kana": "きょう",
+      "kanji_romaji": "今日 / kyou",
+      "meaning": "今天",
+      "example": "きょうは金曜日です。",
+      "example_zh": "今天是星期五。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "N5 授受動詞：～をください",
+      "rule": "表示「請給我某物」的禮貌說法，在日常生活或職場索取資料、工具時經常使用。",
+      "structure": "名詞 + を + ください",
+      "examples": [
+        "水をください。(請給我水。)",
+        "その資料をください。(請給我那份資料。)"
+      ]
+    },
+    {
+      "title": "N5 希望表現：～たいです",
+      "rule": "接在動詞ます形去掉ます之後，用來表達自己「想要做某事」的願望。",
+      "structure": "動詞(ます形去ます) + たいです",
+      "examples": [
+        "日本語を勉強したいです。(我想學日文。)",
+        "新しいパソコンを買いたいです。(我想買新電腦。)"
+      ]
+    }
+  ]
+}
