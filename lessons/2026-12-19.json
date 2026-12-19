@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let's deploy the IoT firmware to the testing device.",
+      "example_zh": "我們來把物聯網韌體部署到測試設備上吧！"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定的",
+      "example": "We need reliable sensors for renewable energy systems.",
+      "example_zh": "我們需要針對再生能源系統的可靠感測器。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "使自動化",
+      "example": "AI tools can help automate our daily coding tasks.",
+      "example_zh": "AI 工具可以幫助我們自動化日常寫扣任務。"
+    },
+    {
+      "word": "monitor",
+      "pos": "v.",
+      "meaning": "監控、監測",
+      "example": "I use this dashboard to monitor the solar panel status.",
+      "example_zh": "我用這個儀表板來監控太陽能板的狀態。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的",
+      "example": "Writing clean code makes our workflow much more efficient.",
+      "example_zh": "寫出乾淨的程式碼會讓我們的的工作流程更有效率。"
+    },
+    {
+      "word": "prototype",
+      "pos": "n.",
+      "meaning": "原型機、樣品",
+      "example": "My weekend project is building an embedded system prototype.",
+      "example_zh": "我週末的專案是打造一個嵌入式系統原型。"
+    },
+    {
+      "word": "troubleshoot",
+      "pos": "v.",
+      "meaning": "排除故障、除錯",
+      "example": "It takes time to troubleshoot hardware connection issues.",
+      "example_zh": "排除硬體連線問題需要花一些時間。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "最佳化、優化",
+      "example": "Let's optimize the power consumption of this IoT device.",
+      "example_zh": "我們來優化這個物聯網設備的耗電量吧！"
+    },
+    {
+      "word": "upgrade",
+      "pos": "v.",
+      "meaning": "升級、提升",
+      "example": "I plan to upgrade my development environment this weekend.",
+      "example_zh": "我計畫這週末升級我的開發環境。"
+    },
+    {
+      "word": "syntax",
+      "pos": "n.",
+      "meaning": "語法、句法",
+      "example": "Sometimes I forget the exact syntax of Python decorators.",
+      "example_zh": "有時候我會忘記 Python 裝飾器的確切語法。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用於表示「讓某人做某事」或「使某事被完成」，在工作溝通和交代任務時非常常用。",
+      "examples": [
+        "I will have the QA team test the new firmware. (我會叫品管團隊測試新韌體。)",
+        "Can you have this bug fixed by tomorrow? (你能在明天前把這個臭蟲修好嗎？)",
+        "He had his laptop upgraded yesterday. (他昨天把筆電拿去升級了。)"
+      ]
+    },
+    {
+      "title": "關係代名詞省略 (Object Relative Pronouns)",
+      "rule": "當關係代名詞（that/which/whom）在子句中作受詞時可以省略，讓工程師日常對話更簡潔自然。",
+      "examples": [
+        "This is the IoT device (that) I built yesterday. (這是我昨天組裝的物聯網設備。)",
+        "The AI tool (which) we use is quite smart. (我們使用的 AI 工具相當聰明。)",
+        "Here is the code (that) you asked for. (這就是你要求的程式碼。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、電燈",
+      "example": "でんきをけしてください。",
+      "example_zh": "請把電燈關掉。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうのしごとはおわりましたか。",
+      "example_zh": "今天的工作結束了嗎？"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "あたらしいパソコンがほしいです。",
+      "example_zh": "我想要一台新電腦。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休假、休息",
+      "example": "あしたは土曜日で、休みです。",
+      "example_zh": "明天是星期六，放假。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作、建造",
+      "example": "あたらしいシステムをつくります。",
+      "example_zh": "我要製作一個新系統。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看、觀看",
+      "example": "このモニターをみてください。",
+      "example_zh": "請看一下這個螢幕。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "じかんがありません。",
+      "example_zh": "我沒有時間。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち日本語をべんきょうします。",
+      "example_zh": "我每天學習日文。"
+    },
+    {
+      "kana": "コーヒー",
+      "kanji_romaji": "ko-hi-",
+      "meaning": "咖啡",
+      "example": "コーヒーを飲みながらプログラムを書きます。",
+      "example_zh": "一邊喝咖啡一邊寫程式。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子、汽車",
+      "example": "でんきじどうしゃは静かです。",
+      "example_zh": "電動車很安靜。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "N5 形容詞 polite 否定形（～くありません / ～ではありません）",
+      "structure": "い形容詞去い+くありません / な形容詞+ではありません",
+      "rule": "用來禮貌地否定人或事物的性質，在職場或日常對話中表現出應有的客氣與禮貌。",
+      "examples": [
+        "このしごとは難しくありません。 (這份工作不難。)",
+        "きょうの天気はよくありません。 (今天的天氣不太好。)"
+      ]
+    },
+    {
+      "title": "N5 授受動詞：～をください",
+      "structure": "名詞 + を + ください",
+      "rule": "向對方禮貌索取某物或請求物品時使用，去咖啡廳點咖啡或跟同事拿資料時超實用。",
+      "examples": [
+        "コーヒーをください。 (請給我一杯咖啡。)",
+        "その資料をください。 (請給我那份資料。)"
+      ]
+    }
+  ]
+}
