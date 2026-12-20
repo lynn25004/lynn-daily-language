@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let us deploy this IoT firmware update today.",
+      "example_zh": "我們今天來部署這個物聯網韌體更新吧。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定運作的",
+      "example": "We need a reliable power source for solar systems.",
+      "example_zh": "我們需要為太陽能系統提供可靠的電源。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "使自動化運作",
+      "example": "I want to automate my morning coffee routine.",
+      "example_zh": "我想把我早晨的咖啡流程自動化。"
+    },
+    {
+      "word": "fluctuate",
+      "pos": "v.",
+      "meaning": "上下波動、起伏不定",
+      "example": "Renewable energy output can fluctuate quite a bit.",
+      "example_zh": "再生能源的發電量可能會有些波動。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "高效率的、省時的",
+      "example": "AI tools make coding much more efficient.",
+      "example_zh": "AI 工具讓寫程式變得有效率多了。"
+    },
+    {
+      "word": "monitor",
+      "pos": "v.",
+      "meaning": "監控、隨時注意狀況",
+      "example": "Let us monitor the sensor data closely now.",
+      "example_zh": "我們現在密切監控一下感測器數據吧。"
+    },
+    {
+      "word": "glitch",
+      "pos": "n.",
+      "meaning": "小故障、程式瑕疵",
+      "example": "There is a minor glitch in the dashboard.",
+      "example_zh": "儀表板上好像有一個小故障。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、使臻於完美",
+      "example": "We should optimize the script for speed.",
+      "example_zh": "我們應該把這個腳本的速度優化一下。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的、平衡的",
+      "example": "Keep the connection stable during testing.",
+      "example_zh": "測試期間請保持連線穩定。"
+    },
+    {
+      "word": "workaround",
+      "pos": "n.",
+      "meaning": "權宜之計、應急方案",
+      "example": "I found a quick workaround for the bug.",
+      "example_zh": "我為這個臭蟲找到了一個快速的暫行解決辦法。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 let 的輕鬆用法",
+      "rule": "用 let 加受動者與原形動詞，輕鬆表達「讓某人或某物做某事」，在工程團隊溝通時非常實用。",
+      "examples": [
+        "Let the script run overnight.（讓腳本跑一整夜吧。）",
+        "Let me check the log files first.（讓我先檢查一下日誌檔案。）",
+        "Let the system test itself automatically.（讓系統自己自動測試吧。）"
+      ]
+    },
+    {
+      "title": "用 used to 表過去習慣",
+      "rule": "用 used to 加原形動詞，輕鬆聊聊過去經常做但現在可能已經改變的事情與工程習慣。",
+      "examples": [
+        "I used to debug manually every night.（我過去習慣每天晚上手動除錯。）",
+        "We used to work with older hardware.（我們以前習慣使用舊硬體。）",
+        "She used to write code in C++.（她以前常用 C++ 寫程式。）"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、電力",
+      "example": "きょうは電気の安全をかくにんします。",
+      "example_zh": "我今天要確認用電安全。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "エンジニアの仕事はとてもおもしろいです。",
+      "example_zh": "工程師的工作非常有趣。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子",
+      "example": "あした、新しい車を見に行きます。",
+      "example_zh": "我明天要去看新車。"
+    },
+    {
+      "kana": "はしる",
+      "kanji_romaji": "走る / hashiru",
+      "meaning": "跑、運轉",
+      "example": "プログラムがうまく走っています。",
+      "example_zh": "程式正順利地運轉著。"
+    },
+    {
+      "kana": "べんり",
+      "kanji_romaji": "便利 / benri",
+      "meaning": "方便的",
+      "example": "AIツールは本当に便利です。",
+      "example_zh": "AI 工具真的很方便。"
+    },
+    {
+      "kana": "よむ",
+      "kanji_romaji": "読む / yomu",
+      "meaning": "閱讀",
+      "example": "まいあさ技術のブログを読みます。",
+      "example_zh": "我每天早上閱讀技術部落格。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作、打造",
+      "example": "IoTのシステムを作りたいです。",
+      "example_zh": "我想打造物聯網系統。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "ちょっと時間をください。",
+      "example_zh": "請給我一點時間。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看、檢視",
+      "example": "モニターのデータを一緒に見ましょう。",
+      "example_zh": "我們一起看螢幕上的數據吧。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休假、休息",
+      "example": "日曜日はしっかり休みます。",
+      "example_zh": "星期日我會好好休息。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "表示移動目的的「に + 行く/来る」",
+      "structure": "名詞(場所) + に + 行く/来る 或 動詞(ます形去掉ます) + に + 行く/来る",
+      "rule": "用「に」連接動作目的地，輕鬆表達「去哪裡做什麼」，日常生活或出差超常用。",
+      "examples": [
+        "会社に仕事をしに行きます。（我去公司上班。）",
+        "本屋へ技術書を買いに行きます。（我去書店買技術書。）"
+      ]
+    },
+    {
+      "title": "表示動作對象的助詞「を」",
+      "structure": "名詞 + を + 動詞",
+      "rule": "助詞「を」標示動作直接受詞，告訴對方你正在對哪個東西進行操作或製作。",
+      "examples": [
+        "コードを書きます。（我寫程式碼。）",
+        "コーヒーを飲みます。（我喝咖啡。）"
+      ]
+    }
+  ]
+}
