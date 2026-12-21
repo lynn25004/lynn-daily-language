@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let's deploy the new IoT firmware update tonight.",
+      "example_zh": "我們今晚來部署新的物聯網韌體更新吧。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "使自動化以節省時間",
+      "example": "I want to automate my daily smart home routines.",
+      "example_zh": "我想把我的日常智慧家庭例行公事自動化。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的、不浪費的",
+      "example": "This new solar panel system is very efficient.",
+      "example_zh": "這個新的太陽能面板系統非常有效率。"
+    },
+    {
+      "word": "debug",
+      "pos": "v.",
+      "meaning": "除錯、找出程式問題",
+      "example": "I spent two hours trying to debug this sensor code.",
+      "example_zh": "我花了兩小時試著幫這個感測器程式碼除錯。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、值得信賴的",
+      "example": "We need a reliable power supply for the green energy project.",
+      "example_zh": "我們需要為這個綠能專案提供可靠的電源。"
+    },
+    {
+      "word": "chill",
+      "pos": "adj.",
+      "meaning": "放鬆的、悠閒自在的",
+      "example": "After a long coding session, I just want to chill.",
+      "example_zh": "結束漫長的寫程式時間後，我只想好好放鬆。"
+    },
+    {
+      "word": "upgrade",
+      "pos": "v.",
+      "meaning": "升級、提升版本",
+      "example": "Don't forget to upgrade your AI tool extensions.",
+      "example_zh": "別忘了升級你的AI工具擴充功能。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的、不易晃動的",
+      "example": "Make sure the Wi-Fi connection is stable before testing.",
+      "example_zh": "測試前請確保 Wi-Fi 連線是穩定的。"
+    },
+    {
+      "word": "gadget",
+      "pos": "n.",
+      "meaning": "小巧的電子機械裝置",
+      "example": "He loves buying cool tech gadgets online.",
+      "example_zh": "他很喜歡在網路上買酷炫的科技小玩意。"
+    },
+    {
+      "word": "routine",
+      "pos": "n.",
+      "meaning": "例行公事、日常作息",
+      "example": "Drinking coffee while reading tech news is my morning routine.",
+      "example_zh": "喝咖啡配科技新聞是我的早晨日常。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "get used to + V-ing",
+      "rule": "表示「逐漸習慣於做某事」，用來談論生活或工作型態的改變，後面要接動名詞。",
+      "examples": [
+        "I got used to working with AI coding assistants.（我逐漸習慣使用AI寫程式助理。）",
+        "She got used to waking up early for the morning meeting.（她漸漸習慣早起參加早會。）",
+        "We need to get used to the new deployment process.（我們需要習慣新的部署流程。）"
+      ]
+    },
+    {
+      "title": "It's time to + V",
+      "rule": "表示「是時候去做某事了」，語氣輕鬆且帶有一點催促去行動的意味。",
+      "examples": [
+        "It's time to test the renewable energy system.（是時候測試再生能源系統了。）",
+        "It's time to take a break and grab some coffee.（是時候休息一下去喝杯咖啡了。）",
+        "It's time to push our code to GitHub.（是時候把程式碼推送到 GitHub 了。）"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "わたしのパソコンはあたらしいです。",
+      "example_zh": "我的電腦是新的。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習、讀書",
+      "example": "まいにち日本語を勉強します。",
+      "example_zh": "我每天學習日文。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうの仕事は終わりました。",
+      "example_zh": "今天的的工作結束了。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假期",
+      "example": "あしたは休みです。",
+      "example_zh": "明天放假。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "ちょっと時間がありません。",
+      "example_zh": "我稍微沒有時間。"
+    },
+    {
+      "kana": "コーヒー",
+      "kanji_romaji": "ko-hi-",
+      "meaning": "咖啡",
+      "example": "コーヒーを飲みます。",
+      "example_zh": "我要喝咖啡。"
+    },
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、燈、電力",
+      "example": "部屋の電気をつけます。",
+      "example_zh": "把房間的燈打開。"
+    },
+    {
+      "kana": "あたらしい",
+      "kanji_romaji": "新しい / atarashii",
+      "meaning": "新的",
+      "example": "あたらしいガジェットを買いました。",
+      "example_zh": "我買了新的電子小玩意。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作、建造",
+      "example": "プログラムを作ります。",
+      "example_zh": "我來寫程式（製作程式）。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看、瞧",
+      "example": "この画面を見てください。",
+      "example_zh": "請看一下這個畫面。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "名詞 + は + 名詞 + です",
+      "rule": "最基礎的肯定句型，意思是「A 是 B」，用來介紹身分、物品或狀態。",
+      "structure": "名詞1 + は + 名詞2 + です",
+      "examples": [
+        "わたしはエンジニアです。（我是工程師。）",
+        "これは新しいパソコンです。（這是新電腦。）"
+      ]
+    },
+    {
+      "title": "名詞 + を + 動詞(ます形)",
+      "rule": "表示動作的受詞，意思是「對（名詞）進行（動詞）的動作」。",
+      "structure": "名詞 + を + 動詞(ます)",
+      "examples": [
+        "コーヒーを飲みます。（我要喝咖啡。）",
+        "プログラムを作ります。（我要寫程式。）"
+      ]
+    }
+  ]
+}
