@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let's deploy the new IoT firmware update tonight.",
+      "example_zh": "我們今晚來部署新的物聯網韌體更新吧。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定的",
+      "example": "We need a reliable power source for solar systems.",
+      "example_zh": "我們需要為太陽能系統準備可靠的電源。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "使自動化",
+      "example": "I want to automate my daily testing routine.",
+      "example_zh": "我想把日常測試流程自動化。"
+    },
+    {
+      "word": "efficiency",
+      "pos": "n.",
+      "meaning": "效率、效能",
+      "example": "AI tools really boost our coding efficiency.",
+      "example_zh": "AI 工具真的大大提升了我們的寫扣效率。"
+    },
+    {
+      "word": "crash",
+      "pos": "v.",
+      "meaning": "當機、崩潰",
+      "example": "The embedded sensor kept crashing all morning.",
+      "example_zh": "那個嵌入式感測器整個早上一直當機。"
+    },
+    {
+      "word": "seamless",
+      "pos": "adj.",
+      "meaning": "無縫的、流暢的",
+      "example": "They want a seamless connection for smart devices.",
+      "example_zh": "他們想要智慧型裝置能有無縫的連線品質。"
+    },
+    {
+      "word": "debug",
+      "pos": "v.",
+      "meaning": "除錯、除蟲",
+      "example": "Grab a coffee and help me debug this code.",
+      "example_zh": "拿杯咖啡來幫我除錯這段程式碼吧。"
+    },
+    {
+      "word": "monitoring",
+      "pos": "n.",
+      "meaning": "監控、監測",
+      "example": "Real-time monitoring is crucial for green energy.",
+      "example_zh": "即時監控對於綠能產業至關重要。"
+    },
+    {
+      "word": "update",
+      "pos": "n.",
+      "meaning": "更新、最新消息",
+      "example": "Check out the latest update on the project status.",
+      "example_zh": "看一下專案進度的最新更新。"
+    },
+    {
+      "word": "workload",
+      "pos": "n.",
+      "meaning": "工作負載、工作量",
+      "example": "My workload is pretty heavy this Wednesday.",
+      "example_zh": "我這個禮拜三的工作量挺繁重的。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "表示要求或安排某人做某事，句型為 have + 受格 + 原形動詞，在職場溝通中非常實用。",
+      "examples": [
+        "I'll have him fix the server bug. (我會叫他去修伺服器臭蟲。)",
+        "Let's have the team test the new feature. (我們讓團隊來測試新功能吧。)",
+        "She had the assistant update the schedule. (她叫助理更新了行程表。)"
+      ]
+    },
+    {
+      "title": "用 used to 表過去習慣",
+      "rule": "用來描述過去常常發生、但現在已經改變的狀態或習慣，後面直接接原形動詞。",
+      "examples": [
+        "I used to write code without AI tools. (我以前寫程式不用 AI 工具。)",
+        "The system used to crash every weekend. (這系統以前每個週末都會當機。)",
+        "We used to work in the office every day. (我們以前每天都在辦公室上班。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうのしごとが終わりました。",
+      "example_zh": "今天的工作結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "あたらしいパソコンを買いたいです。",
+      "example_zh": "我想買一台新電腦。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち日本語を勉強します。",
+      "example_zh": "我每天學習日文。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "いま、ちょっと時間がありません。",
+      "example_zh": "我現在有點沒時間。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假期",
+      "example": "す曜日はしっかり休みます。",
+      "example_zh": "星期三我會好好休息（假設性日常例句）。"
+    },
+    {
+      "kana": "コーヒー",
+      "kanji_romaji": "ko-hi-",
+      "meaning": "咖啡",
+      "example": "コーヒーを飲みながら、コードを書きます。",
+      "example_zh": "邊喝咖啡邊寫程式碼。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsuru",
+      "meaning": "製作、建造",
+      "example": "プログラミングでアプリを作ります。",
+      "example_zh": "用程式設計製作應用程式。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看、瞧",
+      "example": "ちょっと画面を見てください。",
+      "example_zh": "請看一下畫面。"
+    },
+    {
+      "kana": "きょう",
+      "kanji_romaji": "今日 / kyou",
+      "meaning": "今天",
+      "example": "今日はとても寒いです。",
+      "example_zh": "今天非常冷。"
+    },
+    {
+      "kana": "せんせい",
+      "kanji_romaji": "先生 / sensei",
+      "meaning": "老師",
+      "example": "先生、質問があります。",
+      "example_zh": "老師，我有問題要問。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "移動動詞的助詞「に」",
+      "structure": "場所 + に + 行きます/来ます/帰ります",
+      "rule": "表示移動的目的地，跟中文的「去某地」很像，N5 必考的超基本方向概念。",
+      "examples": [
+        "会社に行きます。(我去公司。)",
+        "うちへ帰ります。(我回家去。)"
+      ]
+    },
+    {
+      "title": "存在句（無生物）「に」と「が」",
+      "structure": "場所 + に + 名詞 + が + あります",
+      "rule": "用來表達某個地方「有」某樣非生物的東西，很適合用來描述桌上有電腦或辦公室有設備。",
+      "examples": [
+        "机の上にパソコンがあります。(桌子上有電腦。)",
+        "部屋にテレビがありません。(房間裡沒有電視。)"
+      ]
+    }
+  ]
+}
