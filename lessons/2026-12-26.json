@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署、上線系統",
+      "example": "Let's deploy the IoT firmware update tonight.",
+      "example_zh": "我們今晚來部署物聯網韌體更新吧。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定運作的",
+      "example": "We need a reliable energy source for this sensor.",
+      "example_zh": "我們需要為這個感測器找到可靠的能源。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "自動化處理",
+      "example": "I want to automate my daily smart home tasks.",
+      "example_zh": "我想把我的日常智慧家庭工作自動化。"
+    },
+    {
+      "word": "debug",
+      "pos": "v.",
+      "meaning": "除錯、找尋程式問題",
+      "example": "Debugging this embedded system takes patience.",
+      "example_zh": "幫這個嵌入式系統除錯需要很多耐心。"
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meaning": "有效率的、節能的",
+      "example": "AI tools make coding much more efficient.",
+      "example_zh": "AI 工具讓寫程式變得更有效率。"
+    },
+    {
+      "word": "upgrade",
+      "pos": "v.",
+      "meaning": "升級系統或設備",
+      "example": "It is time to upgrade our server hardware.",
+      "example_zh": "是時候升級我們的伺服器硬體了。"
+    },
+    {
+      "word": "monitor",
+      "pos": "v.",
+      "meaning": "監控、隨時注意",
+      "example": "We monitor the solar panel status remotely.",
+      "example_zh": "我們遠端監控太陽能板的狀態。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的、不易出錯的",
+      "example": "The network connection is finally stable.",
+      "example_zh": "網路連線終於穩定下來了。"
+    },
+    {
+      "word": "solution",
+      "pos": "n.",
+      "meaning": "解決方案、解答",
+      "example": "This green energy solution cuts power waste.",
+      "example_zh": "這個綠能解決方案減少了電力浪費。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化效能、改善",
+      "example": "Let's optimize the battery usage for IoT devices.",
+      "example_zh": "我們來優化物聯網裝置的電池續航力吧。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用來表示「請某人做某事」或「讓某事被處理」，在工程日常溝通中非常實用。",
+      "examples": [
+        "I had my colleague check the code. (我請同事幫忙檢查程式碼。)",
+        "We have the script run automatically. (我們讓腳本自動執行。)",
+        "She had the sensor fixed yesterday. (她昨天找人修好了感測器。)"
+      ]
+    },
+    {
+      "title": "現在完成進行式",
+      "rule": "強調某個動作從過去開始一直持續到現在，很適合用來描述正在除錯或開發的狀態。",
+      "examples": [
+        "I have been debugging this program for hours. (我除錯這個程式已經好幾個小時了。)",
+        "He has been learning AI tools all week. (他整週都在學習 AI 工具。)",
+        "We have been testing the solar system since morning. (我們從早上開始就一直在測試太陽能系統。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作、業務",
+      "example": "きょうのしごとはもうすぐ終わります。",
+      "example_zh": "今天的工作快要結束了。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習、讀書",
+      "example": "まいばん日本語を勉強します。",
+      "example_zh": "我每天晚上都學日文。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦、筆電",
+      "example": "新しいパソコンがほしいです。",
+      "example_zh": "我想要一台新電腦。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "ちょっと時間がありますか。",
+      "example_zh": "你有一點時間嗎？"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假期",
+      "example": "ど曜日は休みです。",
+      "example_zh": "星期六是假日。"
+    },
+    {
+      "kana": "かいしゃ",
+      "kanji_romaji": "会社 / kaisha",
+      "meaning": "公司",
+      "example": "わたしの会社はエンジニアが多いです。",
+      "example_zh": "我們公司工程師很多。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子、汽車",
+      "example": "電気の車は環境にいいです。",
+      "example_zh": "電動車對環境很好。"
+    },
+    {
+      "kana": "つうじょう",
+      "kanji_romaji": "通常 / tsuujou",
+      "meaning": "通常、一般",
+      "example": "通常はここでシステムを起動します。",
+      "example_zh": "通常在這裡啟動系統。"
+    },
+    {
+      "kana": "えき",
+      "kanji_romaji": "駅 / eki",
+      "meaning": "車站",
+      "example": "駅の近くでコーヒーを飲みます。",
+      "example_zh": "我在車站附近喝咖啡。"
+    },
+    {
+      "kana": "あたらしい",
+      "kanji_romaji": "新しい / atarashii",
+      "meaning": "新的",
+      "example": "新しいIoTデバイスを買いました。",
+      "example_zh": "我買了新的物聯網裝置。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "授受動詞：〜をください",
+      "rule": "表示「請給我某物」的禮貌說法，點咖啡或跟同事拿東西時常用。",
+      "structure": "名詞 + を + ください",
+      "examples": [
+        "コーヒーをください。(請給我一杯咖啡。)",
+        "その資料をください。(請給我那份資料。)"
+      ]
+    },
+    {
+      "title": "地點助詞：〜で",
+      "rule": "表示進行某個動作的「場所」，告訴對方你在哪裡做這件事。",
+      "structure": "名詞(場所) + で + 動詞",
+      "examples": [
+        "会社でプログラムを作ります。(我在公司寫程式。)",
+        "カフェで日本語を勉強します。(我在咖啡廳學日文。)"
+      ]
+    }
+  ]
+}
