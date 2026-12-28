@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let us deploy this IoT firmware update today.",
+      "example_zh": "我們今天來部署這個物聯網韌體更新吧。"
+    },
+    {
+      "word": "seamless",
+      "pos": "adj.",
+      "meaning": "無縫的，流暢的",
+      "example": "We need a seamless connection for solar panels.",
+      "example_zh": "我們需要太陽能板之間有流暢的連接。"
+    },
+    {
+      "word": "bottleneck",
+      "pos": "n.",
+      "meaning": "瓶頸，塞車處",
+      "example": "This AI tool helped us find the memory bottleneck.",
+      "example_zh": "這個 AI 工具幫我們找到了記憶體瓶頸。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的，可信賴的",
+      "example": "Renewable energy systems must be super reliable.",
+      "example_zh": "再生能源系統必須非常可靠。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化，使完美",
+      "example": "I want to optimize my daily coding workflow.",
+      "example_zh": "我想優化我日常的寫扣工作流程。"
+    },
+    {
+      "word": "catch up",
+      "pos": "v.",
+      "meaning": "敘舊，趕上進度",
+      "example": "Let us grab a coffee and catch up later.",
+      "example_zh": "我們待會去喝杯咖啡聊聊天吧。"
+    },
+    {
+      "word": "straightforward",
+      "pos": "adj.",
+      "meaning": "簡單明瞭的",
+      "example": "The setup process for this gadget is straightforward.",
+      "example_zh": "這個小工具的設定過程很簡單明瞭。"
+    },
+    {
+      "word": "multitask",
+      "pos": "v.",
+      "meaning": "同時處理多項任務",
+      "example": "My new laptop can multitask without lagging.",
+      "example_zh": "我的新筆電可以多工處理而不卡頓。"
+    },
+    {
+      "word": "innovative",
+      "pos": "adj.",
+      "meaning": "創新的，新穎的",
+      "example": "They are working on innovative green energy tech.",
+      "example_zh": "他們正在開發創新的綠能科技。"
+    },
+    {
+      "word": "wrap up",
+      "pos": "v.",
+      "meaning": "收尾，結束",
+      "example": "Let us wrap up this meeting and grab lunch.",
+      "example_zh": "我們把這個會議收尾然後去吃午餐吧。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用 have 加受動者與原形動詞，表示讓某人或某物做某事，在工作溝通中常拿來指派任務。",
+      "examples": [
+        "I will have the team check the sensor data. (我會叫團隊去檢查感測器數據。)",
+        "Can you have your manager approve this pull request? (你可以叫你主管批准這個合併請求嗎？)",
+        "She had her laptop fixed over the weekend. (她趁週末把筆電修好了。)"
+      ]
+    },
+    {
+      "title": "關係代名詞省略句型",
+      "rule": "當受格的關係代名詞（如 that 或 which）出現在子句中時，可以直接省略，讓英文口語聽起來更簡潔道地。",
+      "examples": [
+        "This is the IoT device (that) I built yesterday. (這是我昨天打造的物聯網裝置。)",
+        "Here is the code (which) we optimized this morning. (這是我們今天早上優化的程式碼。)",
+        "Show me the AI tool (that) you love using. (展示一下你超愛用的那個 AI 工具給我看。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "げんき",
+      "kanji_romaji": "元気 / genki",
+      "meaning": "有精神，健康",
+      "example": "きょうもげんきにがんばりましょう。",
+      "example_zh": "今天也要有精神地加油喔！"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "わたしのしごとはプログラミングです。",
+      "example_zh": "我的工作是寫程式。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "いま、ちょっとじかんがありますか。",
+      "example_zh": "現在有一點時間嗎？"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息，假期",
+      "example": "しゅうまつはゆっくりやすみます。",
+      "example_zh": "週末要好好休息。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "あたらしいパソコンがほしいです。",
+      "example_zh": "我想要一台新電腦。"
+    },
+    {
+      "kana": "コーヒー",
+      "kanji_romaji": "ko-hi-",
+      "meaning": "咖啡",
+      "example": "まいにちコーヒーをのみます。",
+      "example_zh": "我每天都喝咖啡。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち日本語をべんきょうします。",
+      "example_zh": "我每天學習日文。"
+    },
+    {
+      "kana": "まいにち",
+      "kanji_romaji": "毎日 / mainichi",
+      "meaning": "每天",
+      "example": "まいにちコードを書きます。",
+      "example_zh": "我每天寫程式碼。"
+    },
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電，燈光",
+      "example": "へやのでんきをつけてください。",
+      "example_zh": "請把房間的燈打開。"
+    },
+    {
+      "kana": "くるま",
+      "kanji_romaji": "車 / kuruma",
+      "meaning": "車子",
+      "example": "でんきじどうしゃはみらいのくるまです。",
+      "example_zh": "電動車是未來的車子。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "「～から～まで」表示時間或空間的起訖",
+      "structure": "名詞(時間/地點) + から + 名詞(時間/地點) + まで",
+      "rule": "用來表達「從某個時間或地點，到另一個時間或地點」，在日常約定或工作排程超常用。",
+      "examples": [
+        "月曜日から金曜日まで仕事します。(從星期一到星期五工作。)",
+        "九時から五时までパソコンを使います。(從九點到五點使用電腦。)"
+      ]
+    },
+    {
+      "title": "「～ませんか」邀約句型",
+      "structure": "動詞(ます形去掉ます) + ませんか",
+      "rule": "語氣溫柔地邀請對方「要不要一起做某事？」，非常適合約同事喝咖啡或吃午餐。",
+      "examples": [
+        "いっしょにコーヒーを飲みませんか。(要不要一起喝咖啡？)",
+        "あした、ごはんを食べませんか。(明天要不要一起吃個飯？)"
+      ]
+    }
+  ]
+}
