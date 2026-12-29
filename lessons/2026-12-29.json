@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署、把軟體上線",
+      "example": "Let's deploy the new IoT firmware after lunch.",
+      "example_zh": "我們午餐後把新的物聯網韌體部署上去吧。"
+    },
+    {
+      "word": "dashboard",
+      "pos": "n.",
+      "meaning": "儀表板、數據介面",
+      "example": "Check the renewable energy dashboard for live data.",
+      "example_zh": "查看再生能源儀表板以取得即時數據。"
+    },
+    {
+      "word": "bug",
+      "pos": "n.",
+      "meaning": "程式錯誤、小蟲子",
+      "example": "I spent two hours hunting down a stubborn bug.",
+      "example_zh": "我花了两小时抓一個難纏的臭蟲。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、使完美",
+      "example": "We need to optimize the battery usage for safety.",
+      "example_zh": "為了安全起見，我們需要優化電池使用量。"
+    },
+    {
+      "word": "glitch",
+      "pos": "n.",
+      "meaning": "小故障、閃失",
+      "example": "Just a small glitch, the system is back online.",
+      "example_zh": "只是小故障，系統已經恢復上線了。"
+    },
+    {
+      "word": "seamless",
+      "pos": "adj.",
+      "meaning": "無縫的、流暢的",
+      "example": "AI tools make our daily coding workflow seamless.",
+      "example_zh": "AI 工具讓我們的日常寫程式工作流程非常流暢。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "自動化",
+      "example": "Let's automate this repetitive testing process.",
+      "example_zh": "我們把這個重複的測試流程自動化吧。"
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meaning": "穩定的",
+      "example": "The embedded system runs super stable now.",
+      "example_zh": "這個嵌入式系統現在運作得超級穩定。"
+    },
+    {
+      "word": "collaborate",
+      "pos": "v.",
+      "meaning": "合作、協作",
+      "example": "Engineers love to collaborate using Git tools.",
+      "example_zh": "工程師很喜歡用 Git 工具來協作。"
+    },
+    {
+      "word": "deadline",
+      "pos": "n.",
+      "meaning": "最後期限、截止日",
+      "example": "We finished the IoT project before the deadline.",
+      "example_zh": "我們在截止日前完成了物聯網專案。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "表示「叫某人做某事」或「讓某事被處理」，常用於職場上交代工程任務或日常協作。",
+      "examples": [
+        "I will have him fix the sensor bug. (我會叫他去修感測器的臭蟲。)",
+        "She had her laptop repaired yesterday. (她昨天把筆電送修了。)",
+        "Let's have the AI tool generate the test cases. (我們讓 AI 工具來產生測試案例吧。)"
+      ]
+    },
+    {
+      "title": "現在分詞當形容詞",
+      "rule": "用 V-ing 形容事物「令人感覺如何」，經常用來描述寫程式時遇到的狀況或工具特性。",
+      "examples": [
+        "Working with embedded systems is challenging. (處理嵌入式系統很有挑戰性。)",
+        "This new dashboard design looks amazing. (這個新的儀表板設計看起來超讚。)",
+        "Debugging this code is quite frustrating. (除錯這段程式碼蠻讓人沮喪的。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作、事業",
+      "example": "きょうのしごとはこれで終わりです。",
+      "example_zh": "今天的工作就到這裡結束。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦、筆電",
+      "example": "あたらしいパソコンを買いました。",
+      "example_zh": "我買了一台新電腦。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習、功課",
+      "example": "まいにち日本語を勉強しています。",
+      "example_zh": "我每天都在學日文。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "いま、ちょっと時間がありますか。",
+      "example_zh": "現在有一點時間嗎？"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假期",
+      "example": "しゅうまつはゆっくり休みます。",
+      "example_zh": "週末我要好好休息。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作、建造",
+      "example": "AIのツールでアプリを作ります。",
+      "example_zh": "我要用 AI 工具製作應用程式。"
+    },
+    {
+      "kana": "みる",
+      "kanji_romaji": "見る / miru",
+      "meaning": "看、瞧",
+      "example": "このデータを見てください。",
+      "example_zh": "請看一下這個數據。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "wakaru",
+      "meaning": "明白、了解",
+      "example": "すこし日本語がわかります。",
+      "example_zh": "我懂一點日文。"
+    },
+    {
+      "kana": "あたらしい",
+      "kanji_romaji": "新しい / atarashii",
+      "meaning": "新的",
+      "example": "あたらしいシステムは便利です。",
+      "example_zh": "新系統很方便。"
+    },
+    {
+      "kana": "きょう",
+      "kanji_romaji": "今日 / kyou",
+      "meaning": "今天",
+      "example": "きょうは火曜日ですね。",
+      "example_zh": "今天是星期二對吧。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "指示代名詞（これ、それ、あれ）",
+      "rule": "用來指代物品，這適合在辦公室指著硬體設備或電腦畫面時使用。",
+      "structure": "これ / それ / あれ + は + 名詞 + です",
+      "examples": [
+        "これは新しいセンサーです。(這是新的感測器。)",
+        "それは私のパソコンです。(那是我的電腦。)"
+      ]
+    },
+    {
+      "title": "動詞ます形否定（〜ません）",
+      "rule": "表示否定或不做某事，適合在表達日常習慣或拒絕不想要的事物時使用。",
+      "structure": "名詞 + は + 動詞(ます形去掉ます) + ません",
+      "examples": [
+        "きょうは残業しません。(我今天不加班。)",
+        "私はコーヒーを飲みません。(我不喝咖啡。)"
+      ]
+    }
+  ]
+}
