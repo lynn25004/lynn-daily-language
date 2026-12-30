@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署、把軟體上線",
+      "example": "Let us deploy the new firmware update this afternoon.",
+      "example_zh": "我們今天下午來部署新的韌體更新吧。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、穩定運作的",
+      "example": "We need a reliable sensor for this solar power project.",
+      "example_zh": "我們需要一個可靠的感測器來做這個太陽能專案。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "自動化處理",
+      "example": "AI tools can help us automate repetitive testing tasks.",
+      "example_zh": "AI 工具可以幫我們自動化重複的測試任務。"
+    },
+    {
+      "word": "blueprint",
+      "pos": "n.",
+      "meaning": "藍圖、詳細計畫",
+      "example": "Check the architectural blueprint before writing code.",
+      "example_zh": "寫程式之前先看一下架構藍圖。"
+    },
+    {
+      "word": "sync",
+      "pos": "v.",
+      "meaning": "同步資料或進度",
+      "example": "Let us sync up on the IoT dashboard project tomorrow.",
+      "example_zh": "我們明天來同步一下物聯網儀表板專案的進度吧。"
+    },
+    {
+      "word": "glitch",
+      "pos": "n.",
+      "meaning": "小故障、程式小瑕疵",
+      "example": "There is a small glitch in the renewable energy monitor.",
+      "example_zh": "再生能源監控器裡有一個小故障。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、提升效能",
+      "example": "We should optimize the battery usage for this smart device.",
+      "example_zh": "我們應該為這個智慧裝置優化電池使用效率。"
+    },
+    {
+      "word": "feedback",
+      "pos": "n.",
+      "meaning": "回饋意見、反應",
+      "example": "Thanks for your feedback on the latest embedded system.",
+      "example_zh": "謝謝你對最新嵌入式系統的回饋意見。"
+    },
+    {
+      "word": "seamless",
+      "pos": "adj.",
+      "meaning": "無縫的、流暢的",
+      "example": "The transition to the new cloud server was seamless.",
+      "example_zh": "轉移到新雲端伺服器的過程非常流暢無縫。"
+    },
+    {
+      "word": "workshop",
+      "pos": "n.",
+      "meaning": "工作坊、研討會",
+      "example": "I joined an online workshop about generative AI tools today.",
+      "example_zh": "我今天參加了一個關於生成式 AI 工具的線上工作坊。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用來表示「讓某人做某事」或「叫某人去處理事情」，在職場溝通或工程討論中非常常聽到。",
+      "examples": [
+        "I will have the QA team check the IoT device. (我會叫品管團隊檢查這個物聯網裝置。)",
+        "Can you have him update the firmware status? (你可以叫他更新韌體狀態嗎？)",
+        "We had the AI tool generate test cases. (我們讓 AI 工具產生了測試案例。)"
+      ]
+    },
+    {
+      "title": "假設語態表示建議 (It's time that...)",
+      "rule": "用來委婉或急切地指出「現在是時候該做某事了」，非常適合用來推進專案進度。",
+      "examples": [
+        "It is time we optimized the renewable energy code. (是時候該優化我們的再生能源程式碼了。)",
+        "It is time you took a break from debugging. (是時候該從除錯中休息一下了。)",
+        "It is time we deployed the latest update. (是時候該部署最新更新了。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "わたしはパソコンでプログラミングをします。",
+      "example_zh": "我用電腦寫程式。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうのしごとはいそがしいです。",
+      "example_zh": "今天的工作很忙。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "じかんがありませんから、いそぎましょう。",
+      "example_zh": "因為沒有時間了，我們快一點吧。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち日本語（にほんご）をべんきょうします。",
+      "example_zh": "我每天學習日文。"
+    },
+    {
+      "kana": "えんじにあ",
+      "kanji_romaji": "enjinia",
+      "meaning": "工程師",
+      "example": "かれはうでのいいえんじにあです。",
+      "example_zh": "他是一位技術很好的工程師。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假日",
+      "example": "しゅうまつはゆっくりやすみます。",
+      "example_zh": "週末我要好好休息。"
+    },
+    {
+      "kana": "あたらしい",
+      "kanji_romaji": "新しい / atarashii",
+      "meaning": "新的",
+      "example": "あたらしいデバイスを買いました。",
+      "example_zh": "我買了一個新裝置。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "wakaru",
+      "meaning": "明白、了解",
+      "example": "エラーの原因（げんいん）がわかりました。",
+      "example_zh": "我知道錯誤的原因了。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作、建造",
+      "example": "IoTのシステムを作っています。",
+      "example_zh": "我正在製作物聯網系統。"
+    },
+    {
+      "kana": "コーヒー",
+      "kanji_romaji": "koohii",
+      "meaning": "咖啡",
+      "example": "コーヒーをのみながらコードを書きます。",
+      "example_zh": "我一邊喝咖啡一邊寫程式碼。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "存在句：に あります / います",
+      "rule": "用來表達「某處有某物或某人」，無生命用あります，有生命用います。",
+      "structure": "場所 + に + 名詞 + が + あります/います",
+      "examples": [
+        "つくえの上にパソコンがあります。(桌上有電腦。)",
+        "へやにエンジニアがいます。(房間裡有工程師。)"
+      ]
+    },
+    {
+      "title": "希望表現：〜たいです",
+      "rule": "接在動詞ます形（去掉ます）後面，表示說話者自己想要做某個動作。",
+      "structure": "動詞(ます形去掉ます) + たいです",
+      "examples": [
+        "おいしいコーヒーを飲みたいです。(想喝好喝的咖啡。)",
+        "早く日本語を話したいです。(想快點說日文。)"
+      ]
+    }
+  ]
+}
