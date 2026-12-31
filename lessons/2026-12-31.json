@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署、上線系統",
+      "example": "Let's deploy this IoT firmware update tonight.",
+      "example_zh": "我們今晚來部署這個物聯網韌體更新吧。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化、使最完美",
+      "example": "We need to optimize the solar panel efficiency.",
+      "example_zh": "我們需要優化太陽能板的發電效率。"
+    },
+    {
+      "word": "seamless",
+      "pos": "adj.",
+      "meaning": "無縫的、流暢的",
+      "example": "The AI tool provides a seamless workflow.",
+      "example_zh": "這款 AI 工具提供了流暢的工作流程。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的、可信賴的",
+      "example": "Safety systems must be extremely reliable.",
+      "example_zh": "安全系統必須非常可靠。"
+    },
+    {
+      "word": "debugging",
+      "pos": "n.",
+      "meaning": "除錯、除錯過程",
+      "example": "I spent hours debugging the embedded sensor code.",
+      "example_zh": "我花了好幾個小時除錯嵌入式感測器代碼。"
+    },
+    {
+      "word": "proactive",
+      "pos": "adj.",
+      "meaning": "積極主動的",
+      "example": "Be proactive when solving system bottlenecks.",
+      "example_zh": "解決系統瓶頸時要積極主動。"
+    },
+    {
+      "word": "integrate",
+      "pos": "v.",
+      "meaning": "整合、結合",
+      "example": "Can we integrate renewable energy into the grid?",
+      "example_zh": "我們能將再生能源整合到電網中嗎？"
+    },
+    {
+      "word": "maintenance",
+      "pos": "n.",
+      "meaning": "維護、保養",
+      "example": "Routine maintenance keeps our servers running smoothly.",
+      "example_zh": "例行維護能讓我們的伺服器順暢運行。"
+    },
+    {
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "使自動化",
+      "example": "Use AI to automate your daily reports.",
+      "example_zh": "用 AI 來讓你的日常報告自動化。"
+    },
+    {
+      "word": "workload",
+      "pos": "n.",
+      "meaning": "工作量",
+      "example": "This new tool helps reduce our daily workload.",
+      "example_zh": "這個新工具幫助我們減少日常工作量。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "表示「讓／叫某人做某事」，結構為 have + 受詞 + 動詞原形，在職場溝通中非常實用。",
+      "examples": [
+        "I will have the engineer check the server. (我會叫工程師檢查伺服器。)",
+        "She had her team update the firmware. (她讓她的團隊更新了韌體。)",
+        "Let's have AI generate the test cases. (我們讓 AI 來生成測試案例吧。)"
+      ]
+    },
+    {
+      "title": "現在完成進行式 (Present Perfect Continuous)",
+      "rule": "用來強調某個動作從過去開始一直持續到現在，且可能還會繼續下去，常搭配 for 或 since。",
+      "examples": [
+        "I have been debugging this code for two hours. (我除錯這段程式碼已經兩個小時了。)",
+        "We have been working on the IoT project all day. (我們整天都在進行這個物聯網專案。)",
+        "She has been learning Japanese since last year. (她從去年開始就一直在學日文。)"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうのしごとはもうおわりました。",
+      "example_zh": "今天的工作已經結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "あたらしいパソコンを買いました。",
+      "example_zh": "我買了一臺新電腦。"
+    },
+    {
+      "kana": "べんり",
+      "kanji_romaji": "便利 / benri",
+      "meaning": "方便的",
+      "example": "このAIツールはとてもべんりです。",
+      "example_zh": "這個 AI 工具非常方便。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsukuru",
+      "meaning": "製作、建造",
+      "example": "あしたあたらしいシステムをつくります。",
+      "example_zh": "我明天要製作一個新系統。"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假期",
+      "example": "あしたは土曜日で休みです。",
+      "example_zh": "明天是星期六放假。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "ちょっとじかんをください。",
+      "example_zh": "請給我一點時間。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "分かる / wakaru",
+      "meaning": "明白、了解",
+      "example": "エラーの原因がわかりました。",
+      "example_zh": "我知道錯誤的原因了。"
+    },
+    {
+      "kana": "つかう",
+      "kanji_romaji": "使う / tsukau",
+      "meaning": "使用",
+      "example": "このコードをつかってもいいですか。",
+      "example_zh": "可以使用這段程式碼嗎？"
+    },
+    {
+      "kana": "きょう",
+      "kanji_romaji": "今日 / kyou",
+      "meaning": "今天",
+      "example": "きょうは木曜日です。",
+      "example_zh": "今天是星期四。"
+    },
+    {
+      "kana": "はやい",
+      "kanji_romaji": "早い / hayai",
+      "meaning": "早的、快的",
+      "example": "このプログラムはすごく早いです。",
+      "example_zh": "這個程式非常快。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "N5 形容詞否定句 (い形容詞)",
+      "rule": "い形容詞去掉「い」加上「くないです」，表示「不…」。",
+      "structure": "い形容詞(去い) + くないです",
+      "examples": [
+        "このシステムは難しくないです。(這個系統不難。)",
+        "今日の仕事は忙しくないです。(今天的工作不忙。)"
+      ]
+    },
+    {
+      "title": "N5 授受/邀請表現 (～ましょう)",
+      "rule": "動詞「ます形」去掉「ます」加上「ましょう」，表示「一起來做…吧」或「我們…吧」。",
+      "structure": "動詞(ます形去ます) + ましょう",
+      "examples": [
+        "いっしょにコーヒーを飲みましょう。(一起喝杯咖啡吧。)",
+        "あした新しいコードを書きましょう。(明天來寫新程式碼吧。)"
+      ]
+    }
+  ]
+}
