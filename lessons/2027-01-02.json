@@ -1,0 +1,186 @@
+{
+  "english_words": [
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "meaning": "部署軟體或系統",
+      "example": "Let's deploy the IoT code before weekend.",
+      "example_zh": "我們週末前把物聯網程式碼部署上去吧。"
+    },
+    {
+      "word": "glitch",
+      "pos": "n.",
+      "meaning": "小故障或閃失",
+      "example": "There is a slight glitch in the sensor today.",
+      "example_zh": "今天感測器有一個小故障。"
+    },
+    {
+      "word": "optimize",
+      "pos": "v.",
+      "meaning": "優化與改善效率",
+      "example": "We need to optimize the solar panel power usage.",
+      "example_zh": "我們需要優化太陽能板的電力使用。"
+    },
+    {
+      "word": "streamline",
+      "pos": "v.",
+      "meaning": "使簡化有效率",
+      "example": "AI tools can streamline your daily workflow.",
+      "example_zh": "AI工具可以簡化你的日常工作流程。"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的與可信賴的",
+      "example": "Embedded systems must be extremely reliable.",
+      "example_zh": "嵌入式系統必須極度可靠。"
+    },
+    {
+      "word": "stumble",
+      "pos": "v.",
+      "meaning": "絆倒或遇到挫折",
+      "example": "Don't worry if you stumble on bugs.",
+      "example_zh": "遇到臭蟲時別擔心挫折。"
+    },
+    {
+      "word": "refresh",
+      "pos": "v.",
+      "meaning": "重新整理與提神",
+      "example": "Grab some coffee to refresh your mind.",
+      "example_zh": "喝杯咖啡來提神一下吧。"
+    },
+    {
+      "word": "collaborate",
+      "pos": "v.",
+      "meaning": "合作與協同作業",
+      "example": "Engineers collaborate globally via GitHub.",
+      "example_zh": "工程師透過 GitHub 進行全球協作。"
+    },
+    {
+      "word": "prototype",
+      "pos": "n.",
+      "meaning": "產品原型",
+      "example": "The hardware prototype looks pretty solid.",
+      "example_zh": "這個硬體原型看起來相當扎實。"
+    },
+    {
+      "word": "seamless",
+      "pos": "adj.",
+      "meaning": "無縫接軌的",
+      "example": "We want a seamless connection for smart devices.",
+      "example_zh": "我們希望智慧裝置能有無縫連接。"
+    }
+  ],
+  "english_grammar": [
+    {
+      "title": "使役動詞 have 的用法",
+      "rule": "用於表達「叫某人做某事」或「讓某事被處理好」，在工程溝通中指派任務時非常實用。",
+      "examples": [
+        "I will have him fix the server bug.（我會叫他去修伺服器臭蟲。）",
+        "Let's have the renewable energy data updated.（我們把再生能源數據更新一下吧。）",
+        "She had the IoT device tested yesterday.（她昨天讓人把物聯網裝置測試過了。）"
+      ]
+    },
+    {
+      "title": "現在分詞當形容詞修飾",
+      "rule": "使用 V-ing 形容詞來描述「令人感到……的事物」，常拿來形容科技工具或專案狀態。",
+      "examples": [
+        "Working with AI tools is fascinating.（使用AI工具是非常迷人的。）",
+        "This is a challenging embedded system project.（這是一個充滿挑戰的嵌入式系統專案。）",
+        "The new green energy stats are surprising.（這項綠能數據令人驚訝。）"
+      ]
+    }
+  ],
+  "japanese_words": [
+    {
+      "kana": "でんき",
+      "kanji_romaji": "電気 / denki",
+      "meaning": "電、電燈",
+      "example": "へやの電気をつけてください。",
+      "example_zh": "請把房間的燈打開。"
+    },
+    {
+      "kana": "しごと",
+      "kanji_romaji": "仕事 / shigoto",
+      "meaning": "工作",
+      "example": "きょうの仕事はもうおわりました。",
+      "example_zh": "今天的工作已經結束了。"
+    },
+    {
+      "kana": "パソコン",
+      "kanji_romaji": "pasokon",
+      "meaning": "個人電腦",
+      "example": "あたらしいパソコンを買いたいですね。",
+      "example_zh": "好想買一台新電腦啊。"
+    },
+    {
+      "kana": "べんきょう",
+      "kanji_romaji": "勉強 / benkyou",
+      "meaning": "學習",
+      "example": "まいにち日本語を勉強します。",
+      "example_zh": "我每天都學習日文。"
+    },
+    {
+      "kana": "じかん",
+      "kanji_romaji": "時間 / jikan",
+      "meaning": "時間",
+      "example": "ちょっと時間をくれませんか。",
+      "example_zh": "可以給我一點時間嗎？"
+    },
+    {
+      "kana": "やすみ",
+      "kanji_romaji": "休み / yasumi",
+      "meaning": "休息、假日",
+      "example": "土曜日はゆっくり休みます。",
+      "example_zh": "星期六我要好好休息。"
+    },
+    {
+      "kana": "コーヒー",
+      "kanji_romaji": "koohii",
+      "meaning": "咖啡",
+      "example": "朝にコーヒーを飲みます。",
+      "example_zh": "我在早晨喝咖啡。"
+    },
+    {
+      "kana": "つくる",
+      "kanji_romaji": "作る / tsuru",
+      "meaning": "製作、建造",
+      "example": "IoTのプログラムを作ります。",
+      "example_zh": "我要製作物聯網程式。"
+    },
+    {
+      "kana": "わかる",
+      "kanji_romaji": "wakaru",
+      "meaning": "明白、了解",
+      "example": "日本語の文法がだんだんわかります。",
+      "example_zh": "日文文法漸漸懂了。"
+    },
+    {
+      "kana": "あした",
+      "kanji_romaji": "明日 / ashita",
+      "meaning": "明天",
+      "example": "あしたは日曜日です。",
+      "example_zh": "明天是星期日。"
+    }
+  ],
+  "japanese_grammar": [
+    {
+      "title": "N5 授受動詞：あげます（給）",
+      "structure": "主語 + は + 相手 + に + 物 + を + あげます",
+      "rule": "表示自己主動「給」別人東西，日常生活中分享物品或心意時最常使用。",
+      "examples": [
+        "私はエンジニアの友だちにコーヒーをあげます。（我給工程師朋友咖啡。）",
+        "彼は同僚にプログラムの資料をあげます。（他給同事程式資料。）"
+      ]
+    },
+    {
+      "title": "N5 否定表現：～ません",
+      "structure": "名詞/動詞ます形去掉ます + ません",
+      "rule": "用來禮貌地表達「不做某事」或「不是某狀態」，是日常對話中最基礎的否定句型。",
+      "examples": [
+        "きょうは残業をしません。（我今天不加班。）",
+        "私は肉を食べません。（我不吃肉。）"
+      ]
+    }
+  ]
+}
